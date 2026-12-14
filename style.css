@@ -908,6 +908,7 @@ font-size: 0.9rem;
 }
 
 .home-page .card {
+    width: 100%;
     min-height: 238px;
     padding: 14px;
     border: 1px solid rgba(255, 255, 255, 0.9);
@@ -928,6 +929,11 @@ font-size: 0.9rem;
     height: 210px;
     object-fit: cover;
     border-radius: 18px;
+}
+
+.home-page .genre-card .composer-card-image {
+    position: relative;
+    top: -8px;
 }
 
 .home-page .card .icon-circle {
