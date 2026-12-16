@@ -19,7 +19,7 @@ window.FLUTE_LIBRARY_DATA = {
   works: [
     { title: "フルート・ソナタ ロ短調 Op.1-9 HWV 367b", composer: "ゲオルク・フリードリヒ・ヘンデル", kana: "ふるーとそなた", era: "baroque", eraLabel: "バロック", link: "works/handel_sonata_b_minor_page.html", genres: ["sonata"], aliases: ["ヘンデル ソナタ ロ短調", "Handel Sonata B minor"] },
     { title: "6つのソナタ Op.2 第1巻 TWV 40:101, 104, 102", composer: "ゲオルク・フィリップ・テレマン", kana: "むっつのそなた", era: "baroque", eraLabel: "バロック", link: "works/telemann_sonatas_page.html", genres: ["duo", "sonata"], aliases: ["テレマン ソナタ", "Telemann Sonatas Op.2"] },
-    { title: "フルート協奏曲 ト短調《海の嵐》RV 437", composer: "アントニオ・ヴィヴァルディ", kana: "うみのあらし", era: "baroque", eraLabel: "バロック", link: "works/Vivaldi_uminoarasi_page.html", genres: ["concerto"], aliases: ["海の嵐", "La tempesta di mare", "Vivaldi RV 437"] },
+    { title: "フルート協奏曲 ヘ長調《海の嵐》RV 433", composer: "アントニオ・ヴィヴァルディ", kana: "うみのあらし", era: "baroque", eraLabel: "バロック", link: "works/Vivaldi_uminoarasi_page.html", genres: ["concerto"], aliases: ["海の嵐", "La tempesta di mare", "Vivaldi RV 433"] },
     { title: "24のカプリス・エチュード Op.26", composer: "テオバルト・ベーム", kana: "かぷりす", era: "romantic", eraLabel: "ロマン派", link: "works/boehm_24caprices_op26_page.html", genres: ["solo-etude"], aliases: ["24 Caprices Op.26", "ベーム カプリス"] },
     { title: "アンダンテとロンド Op.25", composer: "フランツ・ドップラー", kana: "あんだんてとろんど", era: "romantic", eraLabel: "ロマン派", link: "works/doppler_andanterondo_page.html", genres: ["duo", "piano"], aliases: ["Andante and Rondo Op.25"] },
     { title: "ハンガリー小二重奏曲 Op.36", composer: "フランツ・ドップラー", kana: "はんがりーしょうにじゅうそうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/doppler_duettino_hongrois36_page.html", genres: ["duo", "piano"], aliases: ["Duettino hongrois Op.36"] },
