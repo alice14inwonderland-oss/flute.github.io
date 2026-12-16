@@ -1200,3 +1200,617 @@ font-size: 0.9rem;
         transform: none;
     }
 }
+
+/* ==================== 明るく可愛い作曲家・作品ページ ==================== */
+/* トップページ以外（作曲家一覧・作曲家ページ・曲一覧・作品ページ）に適用 */
+body:not(.home-page) {
+    font-family: 'M PLUS Rounded 1c', 'Quicksand', sans-serif;
+    background:
+        radial-gradient(circle at 8% 4%, rgba(255, 205, 226, 0.72), transparent 20rem),
+        radial-gradient(circle at 94% 12%, rgba(255, 231, 168, 0.68), transparent 18rem),
+        radial-gradient(circle at 88% 88%, rgba(183, 231, 213, 0.58), transparent 20rem),
+        linear-gradient(150deg, #fff6fa 0%, #fffdf2 48%, #eaf8f1 100%);
+    background-attachment: fixed;
+    color: #43554f;
+}
+
+body:not(.home-page) header,
+body:not(.home-page) .baroque-header {
+    padding: 52px 20px 44px;
+    background: linear-gradient(135deg, rgba(255, 227, 239, 0.92) 0%, rgba(255, 246, 217, 0.92) 52%, rgba(223, 243, 234, 0.94) 100%);
+    border-bottom: 4px solid rgba(255, 255, 255, 0.9);
+    text-align: center;
+}
+
+body:not(.home-page) header::before,
+body:not(.home-page) header::after {
+    color: #e58bb1;
+    opacity: 0.38;
+}
+
+body:not(.home-page) header h1,
+body:not(.home-page) h1 {
+    font-family: 'M PLUS Rounded 1c', 'Quicksand', sans-serif;
+    color: #426f62;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    line-height: 1.35;
+}
+
+body:not(.home-page) header p,
+body:not(.home-page) .subtitle {
+    color: #718d84;
+    font-style: normal;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+body:not(.home-page) .container,
+body:not(.home-page) .baroque-container,
+body:not(.home-page) .list {
+    max-width: 900px;
+    margin: 36px auto 44px;
+    padding: 38px;
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.92);
+    box-shadow: 0 18px 45px rgba(213, 143, 176, 0.15);
+}
+
+body:not(.home-page) h2,
+body:not(.home-page) .baroque-h2 {
+    font-family: 'M PLUS Rounded 1c', 'Quicksand', sans-serif;
+    color: #527267;
+    font-weight: 800;
+    border-left: 8px solid #f0bfd4;
+    padding-left: 14px;
+    line-height: 1.45;
+}
+
+body:not(.home-page) h2::before {
+    background: #e58bb1;
+}
+
+body:not(.home-page) h3,
+body:not(.home-page) .baroque-h3 {
+    font-family: 'M PLUS Rounded 1c', 'Quicksand', sans-serif;
+    color: #4f8572;
+    font-weight: 800;
+    border-bottom: 2px dotted #b9ddd2;
+    padding-bottom: 7px;
+}
+
+body:not(.home-page) .section-title {
+    display: block;
+    max-width: none;
+    margin: 34px 0 16px;
+    padding: 0 0 0 14px;
+    border: 0;
+    border-left: 8px solid #f0bfd4;
+    border-radius: 0;
+    background: transparent;
+    color: #527267;
+    font-family: 'M PLUS Rounded 1c', 'Quicksand', sans-serif;
+    font-size: 1.45rem;
+    font-weight: 800;
+    text-align: left;
+}
+
+body:not(.home-page) a {
+    color: #b64f7e;
+    text-decoration: none;
+    border-bottom: 2px solid #f0bfd4;
+    transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+body:not(.home-page) a:hover {
+    color: #477466;
+    border-bottom-color: #7fc1ad;
+}
+
+body:not(.home-page) .spice-box,
+body:not(.home-page) .baroque-spice-box,
+body:not(.home-page) .flavor-box,
+body:not(.home-page) .highlight-box {
+    border: 1px solid #ffe0ec;
+    border-left: 7px solid #f0a8c6;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #fff5f9 0%, #fffaf0 100%);
+    box-shadow: 0 10px 26px rgba(213, 143, 176, 0.10);
+}
+
+body:not(.home-page) .info-box,
+body:not(.home-page) .study-box,
+body:not(.home-page) .info-block,
+body:not(.home-page) .profile-box {
+    border: 1px solid #d7efe4;
+    border-left: 7px solid #8fd0b8;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #f2fbf6 0%, #ffffff 100%);
+    box-shadow: 0 10px 26px rgba(88, 137, 124, 0.10);
+}
+
+body:not(.home-page) .practice-box,
+body:not(.home-page) .practice-tips {
+    border: 1px solid #ffedbe;
+    border-left: 7px solid #f4cf72;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #fffaf0 0%, #ffffff 100%);
+    box-shadow: 0 10px 26px rgba(212, 172, 80, 0.10);
+}
+
+body:not(.home-page) .warning-box {
+    border: 1px solid #ffd9c9;
+    border-left: 7px solid #ffb08a;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #fff6f1 0%, #ffffff 100%);
+    box-shadow: 0 10px 26px rgba(222, 145, 105, 0.10);
+}
+
+body:not(.home-page) .spice-box strong,
+body:not(.home-page) .info-box strong,
+body:not(.home-page) .practice-box strong {
+    color: #527267;
+}
+
+body:not(.home-page) table,
+body:not(.home-page) .works-table,
+body:not(.home-page) .score-table,
+body:not(.home-page) .caprice-table,
+body:not(.home-page) .baroque-table {
+    width: 100%;
+    max-width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    border: 1px solid #dceee8;
+    border-radius: 18px;
+    background: #fff;
+    font-size: 0.96rem;
+}
+
+body:not(.home-page) th {
+    background: linear-gradient(135deg, #dff3ea 0%, #ffe3ef 100%);
+    color: #527267;
+    font-weight: 800;
+    border-color: #dceee8;
+}
+
+body:not(.home-page) td {
+    border-color: #e7f0ec;
+}
+
+body:not(.home-page) tr:nth-child(even) td {
+    background: #fffafd;
+}
+
+body:not(.home-page) .year,
+body:not(.home-page) .era-tag,
+body:not(.home-page) .tag,
+body:not(.home-page) .difficulty {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: #eaf6f0;
+    color: #477466;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+body:not(.home-page) .difficulty.intermediate {
+    background: #fff1c9;
+    color: #8a6414;
+}
+
+body:not(.home-page) .difficulty.advanced {
+    background: #ffe3ef;
+    color: #b64f7e;
+}
+
+body:not(.home-page) .difficulty-meter {
+    overflow: hidden;
+    border-radius: 999px;
+    background: #eaf0ed;
+}
+
+body:not(.home-page) .difficulty-fill {
+    border-radius: 999px;
+    background: linear-gradient(90deg, #8fd0b8, #f0a8c6);
+}
+
+body:not(.home-page) .image-block img,
+body:not(.home-page) .image-wrapper img {
+    border: 6px solid #fff;
+    box-shadow: 0 14px 34px rgba(213, 143, 176, 0.20);
+}
+
+body:not(.home-page) .credit {
+    color: #8aa39a;
+}
+
+body:not(.home-page) .controls {
+    max-width: 900px;
+    margin: 30px auto 6px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    border-radius: 26px;
+    background: rgba(255, 255, 255, 0.82);
+    box-shadow: 0 14px 36px rgba(213, 143, 176, 0.13);
+    box-sizing: border-box;
+}
+
+body:not(.home-page) select,
+body:not(.home-page) input {
+    border: 2px solid #f0bfd4;
+    border-radius: 999px;
+    background: #fff;
+    color: #43554f;
+    font-family: 'M PLUS Rounded 1c', 'Quicksand', sans-serif;
+    font-weight: 700;
+}
+
+body:not(.home-page) select:focus,
+body:not(.home-page) input:focus {
+    outline: none;
+    border-color: #e58bb1;
+    box-shadow: 0 0 0 4px rgba(229, 139, 177, 0.16);
+}
+
+body:not(.home-page) button,
+body:not(.home-page) .youtube-btn {
+    display: inline-block;
+    padding: 10px 22px;
+    border: 0;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #f0a8c6, #e58bb1);
+    color: #fff;
+    font-family: 'M PLUS Rounded 1c', 'Quicksand', sans-serif;
+    font-weight: 800;
+    box-shadow: 0 10px 24px rgba(229, 139, 177, 0.28);
+    cursor: pointer;
+}
+
+body:not(.home-page) .composer-item,
+body:not(.home-page) .song-item {
+    border-bottom: 1px solid #e7f0ec;
+    border-left: 5px solid transparent;
+    border-radius: 14px;
+    color: #527267;
+    font-weight: 700;
+}
+
+body:not(.home-page) .composer-item:hover,
+body:not(.home-page) .song-item:hover {
+    background: linear-gradient(135deg, #fff5f9 0%, #eefaf4 100%);
+    border-left-color: #f0a8c6;
+    color: #426f62;
+}
+
+body:not(.home-page) .song-item strong {
+    color: #527267;
+}
+
+body:not(.home-page) .composer-card {
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    border-radius: 26px;
+    background: rgba(255, 255, 255, 0.92);
+    box-shadow: 0 14px 34px rgba(213, 143, 176, 0.14);
+}
+
+body:not(.home-page) .composer-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 42px rgba(213, 143, 176, 0.20);
+}
+
+body:not(.home-page) .composer-img {
+    border: 5px solid #ffe3ef;
+    box-shadow: 0 10px 26px rgba(213, 143, 176, 0.18);
+}
+
+body:not(.home-page) .composer-name {
+    color: #527267;
+    font-weight: 800;
+}
+
+body:not(.home-page) .years {
+    color: #8aa39a;
+    font-weight: 700;
+}
+
+body:not(.home-page) .back-link {
+    margin: 34px auto 44px;
+    text-align: center;
+}
+
+body:not(.home-page) .back-link a {
+    display: inline-block;
+    padding: 10px 24px;
+    border: 2px solid #f0bfd4;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.9);
+    color: #b64f7e;
+    font-weight: 800;
+    box-shadow: 0 10px 26px rgba(213, 143, 176, 0.14);
+}
+
+body:not(.home-page) .back-link a:hover {
+    border-color: #8fd0b8;
+    color: #477466;
+}
+
+body:not(.home-page) .quote {
+    border-left: 7px solid #f4cf72;
+    border-radius: 0 20px 20px 0;
+    background: #fffaf0;
+    color: #5f7f75;
+}
+
+body:not(.home-page) a:focus-visible,
+body:not(.home-page) button:focus-visible,
+body:not(.home-page) select:focus-visible,
+body:not(.home-page) input:focus-visible {
+    outline: 3px solid rgba(229, 139, 177, 0.55);
+    outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+    body:not(.home-page) header,
+    body:not(.home-page) .baroque-header {
+        padding: 42px 16px 34px;
+    }
+
+    body:not(.home-page) .container,
+    body:not(.home-page) .baroque-container,
+    body:not(.home-page) .list {
+        margin: 24px 12px 34px;
+        padding: 24px 18px;
+        border-radius: 24px;
+    }
+
+    body:not(.home-page) .controls {
+        margin: 22px 12px 4px;
+        padding: 16px;
+    }
+
+    body:not(.home-page) table,
+    body:not(.home-page) .works-table,
+    body:not(.home-page) .score-table,
+    body:not(.home-page) .caprice-table {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body:not(.home-page) .composer-card,
+    body:not(.home-page) a {
+        transition: none;
+    }
+
+    body:not(.home-page) .composer-card:hover {
+        transform: none;
+    }
+}
+
+/* ==================== 一覧は可愛く、個別ページは作品の雰囲気に ==================== */
+body:not(.home-page) {
+    --theme-accent: #e58bb1;
+    --theme-accent-soft: #f0bfd4;
+    --theme-deep: #426f62;
+    --theme-muted: #718d84;
+    --theme-bg-a: rgba(255, 205, 226, 0.72);
+    --theme-bg-b: rgba(255, 231, 168, 0.68);
+    --theme-bg-c: rgba(183, 231, 213, 0.58);
+    --theme-page-a: #fff6fa;
+    --theme-page-b: #fffdf2;
+    --theme-page-c: #eaf8f1;
+    --theme-header-a: rgba(255, 227, 239, 0.92);
+    --theme-header-b: rgba(255, 246, 217, 0.92);
+    --theme-header-c: rgba(223, 243, 234, 0.94);
+    --theme-box: #fff5f9;
+    --theme-border: #ffe0ec;
+    --theme-shadow: rgba(213, 143, 176, 0.15);
+    --theme-heading-font: 'M PLUS Rounded 1c', 'Quicksand', sans-serif;
+    --theme-symbol: "♪";
+}
+
+body.theme-baroque {
+    --theme-accent: #a67c52; --theme-accent-soft: #d9c7a5; --theme-deep: #5a3d21; --theme-muted: #8a7358;
+    --theme-bg-a: rgba(233, 220, 203, 0.85); --theme-bg-b: rgba(243, 229, 195, 0.8); --theme-bg-c: rgba(217, 199, 165, 0.55);
+    --theme-page-a: #fdf8ec; --theme-page-b: #f8f1e5; --theme-page-c: #efe3cf;
+    --theme-header-a: rgba(248, 241, 229, 0.96); --theme-header-b: rgba(233, 220, 203, 0.96); --theme-header-c: rgba(217, 199, 165, 0.92);
+    --theme-box: #fff8e8; --theme-border: #e7d7ba; --theme-shadow: rgba(166, 124, 82, 0.18);
+    --theme-heading-font: Georgia, 'Hiragino Mincho ProN', 'Yu Mincho', serif; --theme-symbol: "♪";
+}
+body.theme-venetian {
+    --theme-accent: #b08a4f; --theme-accent-soft: #a8c8c0; --theme-deep: #4f5a45; --theme-muted: #71806e;
+    --theme-bg-a: rgba(243, 229, 195, 0.85); --theme-bg-b: rgba(191, 224, 220, 0.7); --theme-bg-c: rgba(233, 220, 203, 0.6);
+    --theme-page-a: #fdf8ec; --theme-page-b: #f4f7ef; --theme-page-c: #e2efe9;
+    --theme-header-a: rgba(248, 241, 229, 0.96); --theme-header-b: rgba(232, 239, 224, 0.96); --theme-header-c: rgba(191, 224, 220, 0.92);
+    --theme-box: #fff8e8; --theme-border: #e2d8bd; --theme-shadow: rgba(140, 130, 80, 0.18);
+    --theme-heading-font: Georgia, 'Hiragino Mincho ProN', 'Yu Mincho', serif; --theme-symbol: "♪";
+}
+body.theme-romantic, body.theme-ballade {
+    --theme-accent: #b76e8f; --theme-accent-soft: #e3b7cb; --theme-deep: #6d4057; --theme-muted: #937083;
+    --theme-bg-a: rgba(243, 205, 224, 0.8); --theme-bg-b: rgba(226, 214, 243, 0.72); --theme-bg-c: rgba(255, 231, 217, 0.62);
+    --theme-page-a: #fdf4f8; --theme-page-b: #f8f1fa; --theme-page-c: #f3e8f2;
+    --theme-header-a: rgba(250, 226, 238, 0.96); --theme-header-b: rgba(238, 228, 248, 0.96); --theme-header-c: rgba(255, 238, 226, 0.94);
+    --theme-box: #fdf1f6; --theme-border: #efd3e1; --theme-shadow: rgba(183, 110, 143, 0.17);
+    --theme-heading-font: Georgia, 'Hiragino Mincho ProN', 'Yu Mincho', serif; --theme-symbol: "♬";
+}
+body.theme-ballade {
+    --theme-accent: #8d76b8; --theme-accent-soft: #c9bde4; --theme-deep: #4d3d6e; --theme-muted: #7d7396;
+    --theme-header-a: rgba(232, 226, 248, 0.96); --theme-header-b: rgba(250, 226, 238, 0.96); --theme-symbol: "♬";
+}
+body.theme-spanish {
+    --theme-accent: #c75146; --theme-accent-soft: #f0b49a; --theme-deep: #6e2f28; --theme-muted: #9a6a5e;
+    --theme-bg-a: rgba(255, 205, 180, 0.82); --theme-bg-b: rgba(255, 231, 168, 0.78); --theme-bg-c: rgba(243, 180, 160, 0.55);
+    --theme-page-a: #fff7ef; --theme-page-b: #fff3e4; --theme-page-c: #fde8dc;
+    --theme-header-a: rgba(255, 226, 205, 0.96); --theme-header-b: rgba(255, 240, 205, 0.96); --theme-header-c: rgba(250, 205, 190, 0.94);
+    --theme-box: #fff4ec; --theme-border: #f3d2c2; --theme-shadow: rgba(199, 81, 70, 0.16);
+    --theme-heading-font: Georgia, 'Hiragino Mincho ProN', 'Yu Mincho', serif; --theme-symbol: "♪";
+}
+body.theme-hungarian {
+    --theme-accent: #b84a4a; --theme-accent-soft: #a9c6ae; --theme-deep: #4c3a2d; --theme-muted: #7d7264;
+    --theme-bg-a: rgba(243, 199, 190, 0.8); --theme-bg-b: rgba(255, 240, 205, 0.78); --theme-bg-c: rgba(183, 215, 190, 0.66);
+    --theme-page-a: #fff8ef; --theme-page-b: #fdf6e9; --theme-page-c: #edf4ea;
+    --theme-header-a: rgba(250, 226, 214, 0.96); --theme-header-b: rgba(255, 244, 214, 0.96); --theme-header-c: rgba(220, 238, 222, 0.94);
+    --theme-box: #fff6ee; --theme-border: #ecd8c8; --theme-shadow: rgba(150, 100, 70, 0.16);
+    --theme-heading-font: Georgia, 'Hiragino Mincho ProN', 'Yu Mincho', serif; --theme-symbol: "♬";
+}
+body.theme-french {
+    --theme-accent: #7d8fd1; --theme-accent-soft: #c3cbf0; --theme-deep: #3f4a7a; --theme-muted: #7780a3;
+    --theme-bg-a: rgba(205, 214, 248, 0.8); --theme-bg-b: rgba(232, 220, 248, 0.72); --theme-bg-c: rgba(205, 236, 248, 0.66);
+    --theme-page-a: #f5f6fd; --theme-page-b: #f8f4fc; --theme-page-c: #eaf2fb;
+    --theme-header-a: rgba(226, 232, 252, 0.96); --theme-header-b: rgba(240, 232, 250, 0.96); --theme-header-c: rgba(220, 240, 250, 0.94);
+    --theme-box: #f3f5fe; --theme-border: #d8def5; --theme-shadow: rgba(125, 143, 209, 0.17);
+    --theme-heading-font: Georgia, 'Hiragino Mincho ProN', 'Yu Mincho', serif; --theme-symbol: "♪";
+}
+body.theme-nordic {
+    --theme-accent: #5f8f8b; --theme-accent-soft: #b7d8d2; --theme-deep: #2f5552; --theme-muted: #6d8a87;
+    --theme-bg-a: rgba(191, 224, 220, 0.82); --theme-bg-b: rgba(220, 238, 248, 0.76); --theme-bg-c: rgba(205, 232, 214, 0.66);
+    --theme-page-a: #f2f9f8; --theme-page-b: #f4f9fb; --theme-page-c: #e6f2ee;
+    --theme-header-a: rgba(220, 242, 238, 0.96); --theme-header-b: rgba(226, 240, 250, 0.96); --theme-header-c: rgba(220, 242, 228, 0.94);
+    --theme-box: #eff8f6; --theme-border: #cfe6e0; --theme-shadow: rgba(95, 143, 139, 0.16);
+    --theme-heading-font: Georgia, 'Hiragino Mincho ProN', 'Yu Mincho', serif; --theme-symbol: "♪";
+}
+body.theme-dawn {
+    --theme-accent: #e59a6a; --theme-accent-soft: #f6cfae; --theme-deep: #6b4a3a; --theme-muted: #977b6b;
+    --theme-bg-a: rgba(255, 214, 190, 0.85); --theme-bg-b: rgba(255, 240, 190, 0.8); --theme-bg-c: rgba(191, 226, 248, 0.72);
+    --theme-page-a: #fff8f1; --theme-page-b: #fffaf0; --theme-page-c: #eaf4fb;
+    --theme-header-a: rgba(255, 231, 214, 0.96); --theme-header-b: rgba(255, 246, 205, 0.96); --theme-header-c: rgba(220, 240, 252, 0.94);
+    --theme-box: #fff6ee; --theme-border: #f6ddc9; --theme-shadow: rgba(229, 154, 106, 0.17);
+    --theme-heading-font: Georgia, 'Hiragino Mincho ProN', 'Yu Mincho', serif; --theme-symbol: "☀";
+}
+body.theme-sea {
+    --theme-accent: #2f7f96; --theme-accent-soft: #a9d3de; --theme-deep: #1f4d5c; --theme-muted: #5f8491;
+    --theme-bg-a: rgba(169, 211, 222, 0.85); --theme-bg-b: rgba(191, 226, 240, 0.78); --theme-bg-c: rgba(183, 231, 220, 0.66);
+    --theme-page-a: #f0f8fa; --theme-page-b: #eef6fa; --theme-page-c: #e2f1f2;
+    --theme-header-a: rgba(205, 235, 242, 0.96); --theme-header-b: rgba(220, 240, 248, 0.96); --theme-header-c: rgba(205, 240, 232, 0.94);
+    --theme-box: #eef7fa; --theme-border: #c9e2ea; --theme-shadow: rgba(47, 127, 150, 0.17);
+    --theme-heading-font: Georgia, 'Hiragino Mincho ProN', 'Yu Mincho', serif; --theme-symbol: "〜";
+}
+body.theme-study {
+    --theme-accent: #9a8a4f; --theme-accent-soft: #c9cfae; --theme-deep: #55502f; --theme-muted: #83806a;
+    --theme-bg-a: rgba(240, 232, 195, 0.82); --theme-bg-b: rgba(226, 236, 205, 0.76); --theme-bg-c: rgba(255, 240, 214, 0.66);
+    --theme-page-a: #fdfaf0; --theme-page-b: #f8f9ef; --theme-page-c: #f1f3e2;
+    --theme-header-a: rgba(248, 241, 214, 0.96); --theme-header-b: rgba(238, 244, 220, 0.96); --theme-header-c: rgba(255, 244, 220, 0.94);
+    --theme-box: #fbf8ec; --theme-border: #e6e0c2; --theme-shadow: rgba(154, 138, 79, 0.16);
+    --theme-heading-font: Georgia, 'Hiragino Mincho ProN', 'Yu Mincho', serif; --theme-symbol: "♬";
+}
+body.theme-contemporary {
+    --theme-accent: #4aa3a2; --theme-accent-soft: #a9dcd8; --theme-deep: #2f5f5e; --theme-muted: #6d8f8e;
+    --theme-bg-a: rgba(183, 231, 226, 0.82); --theme-bg-b: rgba(220, 240, 252, 0.76); --theme-bg-c: rgba(255, 240, 190, 0.66);
+    --theme-page-a: #f2fbfa; --theme-page-b: #f4fafc; --theme-page-c: #fff8e6;
+    --theme-header-a: rgba(220, 244, 242, 0.96); --theme-header-b: rgba(226, 242, 252, 0.96); --theme-header-c: rgba(255, 246, 214, 0.94);
+    --theme-box: #effaf9; --theme-border: #cdeae7; --theme-shadow: rgba(74, 163, 162, 0.16);
+    --theme-symbol: "♪";
+}
+body.theme-jewel {
+    --theme-accent: #9b6dd6; --theme-accent-soft: #d3bdf0; --theme-deep: #513a73; --theme-muted: #83739e;
+    --theme-bg-a: rgba(220, 205, 248, 0.85); --theme-bg-b: rgba(255, 205, 232, 0.76); --theme-bg-c: rgba(183, 231, 220, 0.66);
+    --theme-page-a: #faf5fd; --theme-page-b: #fdf4fa; --theme-page-c: #eaf8f3;
+    --theme-header-a: rgba(238, 228, 252, 0.96); --theme-header-b: rgba(255, 228, 244, 0.96); --theme-header-c: rgba(220, 244, 236, 0.94);
+    --theme-box: #f8f2fd; --theme-border: #e3d4f5; --theme-shadow: rgba(155, 109, 214, 0.17);
+    --theme-symbol: "♬";
+}
+body.theme-ice {
+    --theme-accent: #6fb6d9; --theme-accent-soft: #bfe2f2; --theme-deep: #35627d; --theme-muted: #7396a9;
+    --theme-bg-a: rgba(191, 226, 248, 0.88); --theme-bg-b: rgba(220, 244, 252, 0.82); --theme-bg-c: rgba(205, 240, 232, 0.7);
+    --theme-page-a: #f3fafd; --theme-page-b: #f6fcfe; --theme-page-c: #eaf7f5;
+    --theme-header-a: rgba(220, 242, 252, 0.96); --theme-header-b: rgba(238, 250, 254, 0.96); --theme-header-c: rgba(220, 246, 240, 0.94);
+    --theme-box: #f0f9fd; --theme-border: #d2eaf5; --theme-shadow: rgba(111, 182, 217, 0.17);
+    --theme-symbol: "♪";
+}
+
+body:not(.home-page) {
+    background:
+        radial-gradient(circle at 8% 4%, var(--theme-bg-a), transparent 20rem),
+        radial-gradient(circle at 94% 12%, var(--theme-bg-b), transparent 18rem),
+        radial-gradient(circle at 88% 88%, var(--theme-bg-c), transparent 20rem),
+        linear-gradient(150deg, var(--theme-page-a) 0%, var(--theme-page-b) 48%, var(--theme-page-c) 100%);
+    background-attachment: fixed;
+}
+body:not(.home-page) header,
+body:not(.home-page) .baroque-header {
+    background: linear-gradient(135deg, var(--theme-header-a) 0%, var(--theme-header-b) 52%, var(--theme-header-c) 100%);
+}
+body:not(.home-page) header::before,
+body:not(.home-page) header::after {
+    content: var(--theme-symbol);
+    color: var(--theme-accent);
+}
+body:not(.home-page) header h1,
+body:not(.home-page) h1 {
+    font-family: var(--theme-heading-font);
+    color: var(--theme-deep);
+}
+body:not(.home-page) header p,
+body:not(.home-page) .subtitle { color: var(--theme-muted); }
+body:not(.home-page) .container,
+body:not(.home-page) .baroque-container,
+body:not(.home-page) .list,
+body:not(.home-page) .controls { box-shadow: 0 18px 45px var(--theme-shadow); }
+body:not(.home-page) h2,
+body:not(.home-page) .baroque-h2,
+body:not(.home-page) .section-title {
+    font-family: var(--theme-heading-font);
+    color: var(--theme-deep);
+    border-left-color: var(--theme-accent-soft);
+}
+body:not(.home-page) h2::before { background: var(--theme-accent); }
+body:not(.home-page) h3,
+body:not(.home-page) .baroque-h3 {
+    font-family: var(--theme-heading-font);
+    color: var(--theme-deep);
+    border-bottom-color: var(--theme-accent-soft);
+}
+body:not(.home-page) a { color: var(--theme-accent); border-bottom-color: var(--theme-accent-soft); }
+body:not(.home-page) a:hover { color: var(--theme-deep); border-bottom-color: var(--theme-accent); }
+body:not(.home-page) .spice-box,
+body:not(.home-page) .baroque-spice-box,
+body:not(.home-page) .flavor-box,
+body:not(.home-page) .highlight-box {
+    border-color: var(--theme-border);
+    border-left-color: var(--theme-accent);
+    background: linear-gradient(135deg, var(--theme-box) 0%, #ffffff 100%);
+    box-shadow: 0 10px 26px var(--theme-shadow);
+}
+body:not(.home-page) .spice-box strong,
+body:not(.home-page) .info-box strong,
+body:not(.home-page) .practice-box strong { color: var(--theme-deep); }
+body:not(.home-page) th {
+    background: linear-gradient(135deg, var(--theme-header-c) 0%, var(--theme-header-a) 100%);
+    color: var(--theme-deep);
+}
+body:not(.home-page) .year,
+body:not(.home-page) .era-tag,
+body:not(.home-page) .tag {
+    background: var(--theme-box);
+    color: var(--theme-deep);
+}
+body:not(.home-page) .difficulty-fill {
+    background: linear-gradient(90deg, var(--theme-accent-soft), var(--theme-accent));
+}
+body:not(.home-page) .image-block img,
+body:not(.home-page) .image-wrapper img {
+    box-shadow: 0 14px 34px var(--theme-shadow);
+}
+body:not(.home-page) .composer-item,
+body:not(.home-page) .song-item { color: var(--theme-deep); }
+body:not(.home-page) .composer-item:hover,
+body:not(.home-page) .song-item:hover {
+    background: linear-gradient(135deg, var(--theme-box) 0%, #ffffff 100%);
+    border-left-color: var(--theme-accent);
+    color: var(--theme-deep);
+}
+body:not(.home-page) .back-link a {
+    border-color: var(--theme-accent-soft);
+    color: var(--theme-accent);
+    box-shadow: 0 10px 26px var(--theme-shadow);
+}
+body:not(.home-page) .back-link a:hover {
+    border-color: var(--theme-accent);
+    color: var(--theme-deep);
+}
