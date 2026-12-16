@@ -4,7 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Flute Library</title>
-    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
 
     <!-- 外部CSS を読み込む -->
     <link rel="stylesheet" href="style.css">
@@ -33,17 +35,17 @@
         <span id="access-counter">読み込み中…</span>
       </p>
       
-      <img src="Flute.png" alt="Flute icon" class="flute-icon">
-      <!-- 
-        <h1>Flute Library</h1>
-        -->
-        <p class="subtitle">フルート作品・作曲家の辞書サイト   開発中・・</p>
+      <p class="music-notes" aria-hidden="true">♪ ♬ ♪</p>
+      <h1 class="visually-hidden">Flute Library</h1>
+      <img src="Flute.png" alt="Flute Library" class="flute-icon">
+      
+        <p class="subtitle">フルート作品・作曲家の辞書サイト <span class="developing-badge">開発中</span></p>
       
     </header>
 
 <main class="home-main">
     <section class="search-box-section">
-      <h3 class="section-title">曲名からすぐに探す↓↓</h3>
+      <h2 class="section-title">曲名からすぐに探す</h2>
 
      <div class="autocomplete-wrapper">
         <input 
@@ -60,7 +62,7 @@
 
     <!-- 旧検索セクション
    <section class="search-section">
-    <a href="composers/composer_list_page.html" class="card">
+    <a href="composers/composer_list_page.html" class="card card-composer">
 
        
             <div class="icon-circle">🎼</div>
@@ -73,17 +75,20 @@
   <a href="composers/composer_list_page.html" class="card">
      <h3>作曲者から探す</h3>
     <img src="composer.png" alt="作曲家カード" class="composer-card-image">
+    <p class="card-description">作曲家のプロフィールと作品一覧</p>
   </a>
  
-  <a href="works/song_list_page.html" class="card">
+  <a href="works/song_list_page.html" class="card card-song">
     <h3>曲名から探す</h3>
    <img src="music.png" alt="曲カード" class="composer-card-image">
+    <p class="card-description">フルート作品を曲名でチェック</p>
 
   </a>
 
-  <a class="card genre-card" aria-label="ジャンルから探す">
+  <a class="card genre-card card-genre" aria-label="ジャンルから探す（準備中）" aria-disabled="true">
     <h3>ジャンルから探す</h3>
     <img src="Genre.jpeg" alt="ジャンルカード" class="composer-card-image">
+    <p class="card-description"><span class="coming-soon-badge">準備中</span></p>
   </a>
 </section> 
  <!-- 旧検索セクション

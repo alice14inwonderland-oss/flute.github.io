@@ -1018,3 +1018,185 @@ font-size: 0.9rem;
         margin: 0 12px 20px;
     }
 }
+/* ==================== 明るく可愛いトップページデザイン ==================== */
+.home-page {
+    font-family: 'M PLUS Rounded 1c', 'Quicksand', sans-serif;
+    background:
+        radial-gradient(circle at 10% 8%, rgba(255, 205, 226, 0.75), transparent 19rem),
+        radial-gradient(circle at 90% 18%, rgba(255, 231, 168, 0.72), transparent 18rem),
+        radial-gradient(circle at 82% 82%, rgba(183, 231, 213, 0.62), transparent 20rem),
+        linear-gradient(150deg, #fff6fa 0%, #fffdf2 48%, #eaf8f1 100%);
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.home-page header {
+    padding-top: 48px;
+}
+
+.home-page .music-notes {
+    margin: 0 0 8px;
+    color: #e58bb1;
+    font-size: 1.35rem;
+    font-weight: 800;
+    letter-spacing: 0.55em;
+    text-indent: 0.55em;
+}
+
+.home-page .flute-icon {
+    width: min(430px, 86vw);
+    box-sizing: border-box;
+    padding: 18px 24px;
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.78);
+    box-shadow: 0 16px 38px rgba(213, 143, 176, 0.16);
+}
+
+.home-page .subtitle {
+    display: table;
+    margin: 14px auto 0;
+    padding: 7px 16px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.78);
+    box-shadow: 0 8px 22px rgba(88, 137, 124, 0.10);
+    color: #5f7f75;
+    font-weight: 700;
+}
+
+.home-page .developing-badge,
+.home-page .coming-soon-badge {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: #ffe3ef;
+    color: #b64f7e;
+    font-size: 0.78em;
+    font-weight: 800;
+    vertical-align: 0.08em;
+}
+
+.home-page .coming-soon-badge {
+    margin-left: 0;
+    background: #fff1c9;
+    color: #8a6414;
+    font-size: 0.82rem;
+}
+
+.home-page .search-box-section {
+    border-color: rgba(255, 255, 255, 0.96);
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.82);
+    box-shadow: 0 18px 45px rgba(213, 143, 176, 0.16);
+}
+
+.home-page .section-title {
+    font-family: 'M PLUS Rounded 1c', 'Quicksand', sans-serif;
+    font-weight: 800;
+}
+
+.home-page .autocomplete-wrapper input {
+    border-color: #f0bfd4;
+    font-family: 'M PLUS Rounded 1c', 'Quicksand', sans-serif;
+}
+
+.home-page .autocomplete-wrapper input:focus {
+    border-color: #e58bb1;
+    box-shadow: 0 10px 28px rgba(229, 139, 177, 0.22);
+}
+
+.home-page .card {
+    border-radius: 26px;
+}
+
+.home-page .card-composer {
+    background: rgba(246, 238, 248, 0.92);
+}
+
+.home-page .card-song {
+    background: rgba(255, 241, 232, 0.94);
+}
+
+.home-page .card-genre {
+    background: rgba(234, 246, 240, 0.94);
+    cursor: default;
+}
+
+.home-page .card-composer h3 { color: #7a5c8f; }
+.home-page .card-song h3 { color: #b95527; }
+.home-page .card-genre h3 { color: #477466; }
+
+.home-page .card h3 {
+    margin-bottom: 14px;
+    font-family: 'M PLUS Rounded 1c', 'Quicksand', sans-serif;
+    font-weight: 800;
+}
+
+.home-page .card-description {
+    margin: 13px 4px 2px;
+    color: #718d84;
+    font-size: 0.88rem;
+    font-weight: 700;
+    line-height: 1.55;
+}
+
+.home-page .genre-card:hover {
+    transform: translateY(0);
+    box-shadow: 0 14px 34px rgba(88, 137, 124, 0.14);
+}
+
+.home-page .genre-card:hover .composer-card-image {
+    transform: none;
+}
+
+.home-page a:focus-visible,
+.home-page input:focus-visible {
+    outline: 3px solid rgba(229, 139, 177, 0.55);
+    outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+    .home-page header {
+        padding-top: 62px;
+    }
+
+    .home-page .music-notes {
+        font-size: 1.1rem;
+    }
+
+    .home-page .flute-icon {
+        width: min(340px, 90vw);
+        padding: 14px 16px;
+        border-radius: 24px;
+    }
+
+    .home-page .subtitle {
+        max-width: 92vw;
+        font-size: 0.88rem;
+        line-height: 1.6;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .home-page .card,
+    .home-page .composer-card-image,
+    .home-page .autocomplete-wrapper input {
+        transition: none;
+    }
+
+    .home-page .card:hover,
+    .home-page .card:hover .composer-card-image {
+        transform: none;
+    }
+}
