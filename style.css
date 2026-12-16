@@ -1983,3 +1983,9 @@ body:not(.home-page) input,
 body:not(.home-page) select,
 body:not(.home-page) textarea { background: #fdfaf4; }
 body:not(.home-page) img { filter: saturate(0.94) brightness(0.99); }
+
+/* ロゴ・カード画像の白地を背景になじませる（乗算ブレンド） */
+.home-page .flute-icon,
+.home-page .composer-card-image {
+    mix-blend-mode: multiply;
+}
