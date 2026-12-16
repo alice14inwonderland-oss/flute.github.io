@@ -1991,7 +1991,7 @@ body:not(.home-page) img { filter: saturate(0.94) brightness(0.99); }
 }
 
 /* motivation box */
-.motivation-box{background:linear-gradient(135deg,#fdf3e3,#fdeef2);border:2px dashed #e8b4c8;border-radius:18px;padding:18px 20px;margin:28px 0}
+.motivation-box{background:linear-gradient(135deg,#fdf3e3,#fdeef2);border:2px dashed #e8b4c8;border-radius:18px;padding:18px 20px;margin:28px 0;box-sizing:border-box;width:100%}
 .motivation-title{font-weight:700;color:#c25e7e;margin:0 0 8px}
 .motivation-box p{margin:6px 0}
 .motivation-step{background:#fdfaf4;border-radius:12px;padding:10px 14px}
