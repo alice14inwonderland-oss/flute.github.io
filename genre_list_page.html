@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ジャンルから探す | Flute Library</title>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SJJBPGTQ02"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-SJJBPGTQ02');
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261216e">
+</head>
+<body class="theme-cute">
+
+<header>
+  <h1>ジャンルから探す</h1>
+  <p>時代・編成でフルート作品をチェック</p>
+</header>
+
+<main class="genre-main">
+  <section aria-label="時代から探す">
+    <h2 class="genre-heading">時代から探す</h2>
+    <div class="genre-grid" id="eraGrid"></div>
+  </section>
+
+  <section aria-label="編成・ジャンルから探す">
+    <h2 class="genre-heading">編成・ジャンルから探す</h2>
+    <div class="genre-grid" id="genreGrid"></div>
+  </section>
+
+  <section aria-label="作品一覧">
+    <h2 class="genre-heading" id="resultTitle">すべての作品</h2>
+    <div class="list genre-list" id="workList"></div>
+  </section>
+</main>
+
+<!-- dictionary-nav -->
+<nav class="dictionary-nav" aria-label="関連ページ"><a href="composers/composer_list_page.html">作曲家一覧</a><a href="works/song_list_page.html">曲一覧</a><a href="genre_list_page.html">ジャンルから探す</a><a href="index.html">トップ</a></nav>
+
+<script src="site-data.js"></script>
+<script>
+// ジャンル・時代・曲データは site-data.js で一元管理しています
+const data = window.FLUTE_LIBRARY_DATA;
+const eraGrid = document.getElementById("eraGrid");
+const genreGrid = document.getElementById("genreGrid");
+const workList = document.getElementById("workList");
+const resultTitle = document.getElementById("resultTitle");
+let selected = { type: "all", id: "all", label: "すべての作品" };
+
+function countFor(type, id) {
+  return data.works.filter(w => type === "era" ? w.era === id : (w.genres || []).includes(id)).length;
+}
+
+function renderCards() {
+  const allCard = `
+    <button type="button" class="genre-card-item ${selected.type === "all" ? "is-selected" : ""}" data-type="all" data-id="all" data-label="すべての作品">
+      <strong>すべての作品</strong>
+      <span class="list-meta">${data.works.length}曲</span>
+    </button>`;
+  eraGrid.innerHTML = allCard + data.eras.map(era => `
+    <button type="button" class="genre-card-item ${selected.type === "era" && selected.id === era.id ? "is-selected" : ""}" data-type="era" data-id="${era.id}" data-label="${era.label}の作品">
+      <strong>${era.label}</strong>
+      <span class="genre-description">${era.description}</span>
+      <span class="list-meta">${countFor("era", era.id)}曲</span>
+    </button>`).join("");
+  genreGrid.innerHTML = data.genres.map(genre => `
+    <button type="button" class="genre-card-item ${selected.type === "genre" && selected.id === genre.id ? "is-selected" : ""}" data-type="genre" data-id="${genre.id}" data-label="${genre.label}">
+      <strong>${genre.label}</strong>
+      <span class="genre-description">${genre.description}</span>
+      <span class="list-meta">${countFor("genre", genre.id)}曲</span>
+    </button>`).join("");
+  document.querySelectorAll(".genre-card-item").forEach(card => {
+    card.addEventListener("click", () => {
+      selected = { type: card.dataset.type, id: card.dataset.id, label: card.dataset.label };
+      history.replaceState(null, "", selected.type === "all" ? location.pathname : "#" + selected.type + "-" + selected.id);
+      renderCards();
+      renderWorks();
+    });
+  });
+}
+
+function renderWorks() {
+  const filtered = data.works.filter(w =>
+    selected.type === "all" ||
+    (selected.type === "era" ? w.era === selected.id : (w.genres || []).includes(selected.id))
+  );
+  resultTitle.textContent = selected.label + "（" + filtered.length + "曲）";
+  workList.innerHTML = filtered.length ? filtered.map(work => `
+    <div class="song-item" onclick="location.href='${work.link}'">
+      <strong>${work.title}</strong>
+      <span class="list-meta">${work.composer} ／ ${work.eraLabel}</span>
+    </div>`).join("") : '<p class="list-empty">該当する曲がありません。</p>';
+}
+
+// URLの #era-baroque / #genre-piano などから初期表示を決める
+const hash = location.hash.replace("#", "");
+const [hashType, ...hashIdParts] = hash.split("-");
+const hashId = hashIdParts.join("-");
+if ((hashType === "era" || hashType === "genre") && hashId) {
+  const found = (hashType === "era" ? data.eras : data.genres).find(item => item.id === hashId);
+  if (found) {
+    selected = { type: hashType, id: found.id, label: hashType === "era" ? found.label + "の作品" : found.label };
+  }
+}
+renderCards();
+renderWorks();
+</script>
+
+</body>
+</html>

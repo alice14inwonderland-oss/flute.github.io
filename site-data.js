@@ -17,17 +17,33 @@ window.FLUTE_LIBRARY_DATA = {
     { name: "八木澤 教司", nameEn: "Satoshi Yagisawa", kana: "やぎさわ", era: "contemporary", eraLabel: "現代", years: "1975–", link: "composers/yagisawa.html" }
   ],
   works: [
-    { title: "フルート・ソナタ ロ短調 Op.1-9 HWV 367b", composer: "ゲオルク・フリードリヒ・ヘンデル", kana: "ふるーとそなた", era: "baroque", eraLabel: "バロック", link: "works/handel_sonata_b_minor_page.html", aliases: ["ヘンデル ソナタ ロ短調", "Handel Sonata B minor"] },
-    { title: "6つのソナタ Op.2 第1巻 TWV 40:101, 104, 102", composer: "ゲオルク・フィリップ・テレマン", kana: "むっつのそなた", era: "baroque", eraLabel: "バロック", link: "works/telemann_sonatas_page.html", aliases: ["テレマン ソナタ", "Telemann Sonatas Op.2"] },
-    { title: "フルート協奏曲 ト短調《海の嵐》RV 437", composer: "アントニオ・ヴィヴァルディ", kana: "うみのあらし", era: "baroque", eraLabel: "バロック", link: "works/Vivaldi_uminoarasi_page.html", aliases: ["海の嵐", "La tempesta di mare", "Vivaldi RV 437"] },
-    { title: "24のカプリス・エチュード Op.26", composer: "テオバルト・ベーム", kana: "かぷりす", era: "romantic", eraLabel: "ロマン派", link: "works/boehm_24caprices_op26_page.html", aliases: ["24 Caprices Op.26", "ベーム カプリス"] },
-    { title: "アンダンテとロンド Op.25", composer: "フランツ・ドップラー", kana: "あんだんてとろんど", era: "romantic", eraLabel: "ロマン派", link: "works/doppler_andanterondo_page.html", aliases: ["Andante and Rondo Op.25"] },
-    { title: "ハンガリー小二重奏曲 Op.36", composer: "フランツ・ドップラー", kana: "はんがりーしょうにじゅうそうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/doppler_duettino_hongrois36_page.html", aliases: ["Duettino hongrois Op.36"] },
-    { title: "ハンガリー田園幻想曲 Op.26", composer: "フランツ・ドップラー", kana: "はんがりーでんえんげんそうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/doppler_hungarian_fantasy_page.html", aliases: ["Hungarian Pastoral Fantasy", "Fantaisie pastorale hongroise"] },
-    { title: "バラード Op.288", composer: "カール・ライネッケ", kana: "ばらーど", era: "romantic", eraLabel: "ロマン派", link: "works/Reinecke_balad288_page.html", aliases: ["Reinecke Ballade Op.288", "ライネッケ バラード"] },
-    { title: "朝〜《ペール・ギュント》組曲より", composer: "エドヴァルド・グリーグ", kana: "あさ", era: "romantic", eraLabel: "ロマン派", link: "works/grieg_morning_page.html", aliases: ["グリーグ 朝", "Morning Mood", "Peer Gynt"] },
-    { title: "Enseignement Complet de la Flûte", composer: "マルセル・モイーズ", kana: "あんせーにゅまん", era: "modern", eraLabel: "20世紀", link: "works/enseignement_complet_de_la_flute_page.html", aliases: ["モイーズ 教本", "Moyse Enseignement"] },
-    { title: "ジュエリーズ", composer: "八木澤 教司", kana: "じゅえりーず", era: "contemporary", eraLabel: "現代", link: "works/yagisawa_jewelry.html", aliases: ["Jewelries", "八木澤 ジュエリーズ"] },
-    { title: "トリプルあいす", composer: "八木澤 教司", kana: "とりぷるあいす", era: "contemporary", eraLabel: "現代", link: "works/yagisawa_tripleice.html", aliases: ["Triple Ice", "八木澤 トリプルあいす"] }
+    { title: "フルート・ソナタ ロ短調 Op.1-9 HWV 367b", composer: "ゲオルク・フリードリヒ・ヘンデル", kana: "ふるーとそなた", era: "baroque", eraLabel: "バロック", link: "works/handel_sonata_b_minor_page.html", genres: ["sonata"], aliases: ["ヘンデル ソナタ ロ短調", "Handel Sonata B minor"] },
+    { title: "6つのソナタ Op.2 第1巻 TWV 40:101, 104, 102", composer: "ゲオルク・フィリップ・テレマン", kana: "むっつのそなた", era: "baroque", eraLabel: "バロック", link: "works/telemann_sonatas_page.html", genres: ["duo", "sonata"], aliases: ["テレマン ソナタ", "Telemann Sonatas Op.2"] },
+    { title: "フルート協奏曲 ト短調《海の嵐》RV 437", composer: "アントニオ・ヴィヴァルディ", kana: "うみのあらし", era: "baroque", eraLabel: "バロック", link: "works/Vivaldi_uminoarasi_page.html", genres: ["concerto"], aliases: ["海の嵐", "La tempesta di mare", "Vivaldi RV 437"] },
+    { title: "24のカプリス・エチュード Op.26", composer: "テオバルト・ベーム", kana: "かぷりす", era: "romantic", eraLabel: "ロマン派", link: "works/boehm_24caprices_op26_page.html", genres: ["solo-etude"], aliases: ["24 Caprices Op.26", "ベーム カプリス"] },
+    { title: "アンダンテとロンド Op.25", composer: "フランツ・ドップラー", kana: "あんだんてとろんど", era: "romantic", eraLabel: "ロマン派", link: "works/doppler_andanterondo_page.html", genres: ["duo", "piano"], aliases: ["Andante and Rondo Op.25"] },
+    { title: "ハンガリー小二重奏曲 Op.36", composer: "フランツ・ドップラー", kana: "はんがりーしょうにじゅうそうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/doppler_duettino_hongrois36_page.html", genres: ["duo", "piano"], aliases: ["Duettino hongrois Op.36"] },
+    { title: "ハンガリー田園幻想曲 Op.26", composer: "フランツ・ドップラー", kana: "はんがりーでんえんげんそうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/doppler_hungarian_fantasy_page.html", genres: ["piano"], aliases: ["Hungarian Pastoral Fantasy", "Fantaisie pastorale hongroise"] },
+    { title: "バラード Op.288", composer: "カール・ライネッケ", kana: "ばらーど", era: "romantic", eraLabel: "ロマン派", link: "works/Reinecke_balad288_page.html", genres: ["piano"], aliases: ["Reinecke Ballade Op.288", "ライネッケ バラード"] },
+    { title: "朝〜《ペール・ギュント》組曲より", composer: "エドヴァルド・グリーグ", kana: "あさ", era: "romantic", eraLabel: "ロマン派", link: "works/grieg_morning_page.html", genres: ["orchestra"], aliases: ["グリーグ 朝", "Morning Mood", "Peer Gynt"] },
+    { title: "Enseignement Complet de la Flûte", composer: "マルセル・モイーズ", kana: "あんせーにゅまん", era: "modern", eraLabel: "20世紀", link: "works/enseignement_complet_de_la_flute_page.html", genres: ["method"], aliases: ["モイーズ 教本", "Moyse Enseignement"] },
+    { title: "ジュエリーズ", composer: "八木澤 教司", kana: "じゅえりーず", era: "contemporary", eraLabel: "現代", link: "works/yagisawa_jewelry.html", genres: ["ensemble"], aliases: ["Jewelries", "八木澤 ジュエリーズ"] },
+    { title: "トリプルあいす", composer: "八木澤 教司", kana: "とりぷるあいす", era: "contemporary", eraLabel: "現代", link: "works/yagisawa_tripleice.html", genres: ["ensemble"], aliases: ["Triple Ice", "八木澤 トリプルあいす"] }
+  ],
+  genres: [
+    { id: "piano", label: "フルートとピアノ", description: "ピアノ伴奏で演奏する定番レパートリー" },
+    { id: "duo", label: "フルート二重奏", description: "2本のフルートで楽しむ曲" },
+    { id: "ensemble", label: "フルートアンサンブル", description: "3重奏・6重奏など、みんなで演奏" },
+    { id: "concerto", label: "協奏曲", description: "管弦楽をバックにソロを奏でる" },
+    { id: "sonata", label: "ソナタ", description: "古典的な形式で書かれた作品" },
+    { id: "solo-etude", label: "無伴奏・練習曲", description: "一人で向き合う技巧と音楽" },
+    { id: "method", label: "教本", description: "奏法を学ぶための教材" },
+    { id: "orchestra", label: "管弦楽曲", description: "オーケストラの名曲から" }
+  ],
+  eras: [
+    { id: "baroque", label: "バロック", description: "バッハ、ヘンデル、テレマン、ヴィヴァルディの時代" },
+    { id: "romantic", label: "ロマン派", description: "歌うような旋律と豊かな表現" },
+    { id: "modern", label: "20世紀", description: "近代フルート奏法の確立期" },
+    { id: "contemporary", label: "現代", description: "今を生きる作曲家の作品" }
   ]
 };
