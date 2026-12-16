@@ -1986,3 +1986,12 @@ body:not(.home-page) img { filter: saturate(0.94) brightness(0.99); }
 .motivation-title{font-weight:700;color:#c25e7e;margin:0 0 8px}
 .motivation-box p{margin:6px 0}
 .motivation-step{background:#fdfaf4;border-radius:12px;padding:10px 14px}
+
+/* 楽譜アフィリエイトカード */
+.score-affiliate-card{display:flex;gap:16px;align-items:center;background:#fdfaf4;border:1px solid #ead9c8;border-radius:16px;padding:14px;text-decoration:none;color:inherit;box-shadow:0 2px 8px rgba(180,140,100,.12);transition:transform .2s,box-shadow .2s}
+.score-affiliate-card:hover{transform:translateY(-3px);box-shadow:0 6px 16px rgba(180,140,100,.2)}
+.score-affiliate-card img{width:110px;height:auto;border-radius:8px;flex-shrink:0}
+.score-affiliate-body{display:flex;flex-direction:column;gap:8px}
+.score-affiliate-name{font-weight:bold;line-height:1.5}
+.score-affiliate-btn{display:inline-block;background:#bf0000;color:#fff;font-size:13px;font-weight:bold;padding:7px 18px;border-radius:16px;width:fit-content}
+.score-affiliate-note{font-size:11px;color:#999}

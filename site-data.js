@@ -34,6 +34,10 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "24の練習曲 Op.21", composer: "ヨアヒム・アンデルセン", kana: "にじゅうよんのれんしゅうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/andersen_24_op21_page.html", genres: ["method", "solo-etude"], aliases: ["アンデルセン 練習曲", "Andersen Op.21"] },
     { title: "20の小練習曲 Op.132", composer: "ジュゼッペ・ガリボルディ", kana: "にじゅっこのしょうれんしゅうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/gariboldi_20_op132_page.html", genres: ["method", "solo-etude"], aliases: ["ガリボルディ 練習曲", "Gariboldi Op.132"] },
     { title: "音階と分散和音〜480の技術練習", composer: "マルセル・モイーズ", kana: "おんかいとぶんさんわおん", era: "modern", eraLabel: "20世紀", link: "works/moyse_gammes_arpeges_page.html", genres: ["method", "solo-etude"], aliases: ["モイーズ 音階", "Gammes et arpèges"] },
+    { title: "フルート協奏曲第1番 ト長調 K.313", composer: "ヴォルフガング・アマデウス・モーツァルト", kana: "ふるーときょうそうきょく", era: "classical", eraLabel: "古典派", link: "works/mozart_concerto_g_k313_page.html", genres: ["concerto"], aliases: ["モーツァルト 協奏曲", "Mozart K.313", "Mozart flute concerto"] },
+    { title: "フルート協奏曲", composer: "ジャック・イベール", kana: "ふるーときょうそうきょく", era: "modern", eraLabel: "20世紀", link: "works/ibert_concerto_page.html", genres: ["concerto"], aliases: ["イベール 協奏曲", "Ibert flute concerto"] },
+    { title: "牧神の午後への前奏曲", composer: "クロード・ドビュッシー", kana: "ぼくしんのごごへのぜんそうきょく", era: "impressionist", eraLabel: "近代", link: "works/debussy_faune_page.html", genres: ["orchestra"], aliases: ["ドビュッシー 牧神", "Prelude to the Afternoon of a Faun"] },
+    { title: "スケルツォ〜《真夏の夜の夢》Op.61より", composer: "フェリックス・メンデルスゾーン", kana: "すけるつぉ", era: "romantic", eraLabel: "ロマン派", link: "works/mendelssohn_scherzo_page.html", genres: ["orchestra"], aliases: ["メンデルスゾーン スケルツォ", "Mendelssohn Scherzo"] },
   ],
   genres: [
     { id: "piano", label: "フルートとピアノ", description: "ピアノ伴奏で演奏する定番レパートリー" },
@@ -47,7 +51,9 @@ window.FLUTE_LIBRARY_DATA = {
   ],
   eras: [
     { id: "baroque", label: "バロック", description: "バッハ、ヘンデル、テレマン、ヴィヴァルディの時代" },
+    { id: "classical", label: "古典派", description: "モーツァルトの明るく均整のとれた時代" },
     { id: "romantic", label: "ロマン派", description: "歌うような旋律と豊かな表現" },
+    { id: "impressionist", label: "近代", description: "ドビュッシーに代表される色彩の音楽" },
     { id: "modern", label: "20世紀", description: "近代フルート奏法の確立期" },
     { id: "contemporary", label: "現代", description: "今を生きる作曲家の作品" }
   ]
