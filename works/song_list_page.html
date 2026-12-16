@@ -137,7 +137,7 @@
     gtag('config', 'G-SJJBPGTQ02');
   </script>
   <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css?v=20261216c">
+  <link rel="stylesheet" href="../style.css?v=20261216d">
 </head>
 <body class="theme-cute">
 
@@ -168,134 +168,40 @@
 <div class="list" id="songList"></div>
 
 
+<script src="../site-data.js"></script>
 <script>
-// =====================
-//   曲データベース
-//   ★ ここは外部JSに分けることも可能！
-// =====================
-const songs = [
-  {
-    title: "ハンガリー田園幻想曲 Op.26",
-    composer: "フランツ・ドップラー",
-    era: "romantic",
-    link: "../works/doppler_hungarian_fantasy_page.html"
-  },
-  {
-    title: "アンダンテとロンド Op.25",
-    composer: "フランツ・ドップラー",
-    era: "romantic",
-    link: "../works/doppler_andanterondo_page.html"
-  },
-  {
-    title: "ハンガリー小二重奏曲 Op.36",
-    composer: "フランツ・ドップラー",
-    era: "romantic",
-    link: "../works/doppler_duettino_hongrois36_page.html"
-  },
-  {
-    title: "バラード　Op.288",
-    composer: "カール・ライネッケ",
-    era: "romantic",
-    link: "../works/Reinecke_balad288_page.html"
-  },
-  {
-    title: "<<海の嵐>> RV 437",
-    composer: "アントニオ・ヴィヴァルディ",
-    era: "baroque",
-    link: "../works/Vivaldi_uminoarasi_page.html"
-  },
-
-   {
-    title: "ジュエリーズ",
-    composer: "八木澤 教司",
-    era: "contemporary",
-    link: "../works/yagisawa_jewelry.html"
-  },
-
-   {
-    title: "トリプルあいす",
-    composer: "八木澤 教司",
-    era: "contemporary",
-    link: "../works/yagisawa_tripleice.html"
-  },
-  {
-    title: "24のカプリス・エチュード, Op. 26",
-    composer: "テオバルト・ベーム",
-    era: "romantic",
-    link: "../works/boehm_24caprices_op26_page.html"
-  },
-  {
-    title: "Enseignement Complet de la Flûte",
-    composer: "マルセル・モイーズ",
-    era: "modern",
-    link: "../works/enseignement_complet_de_la_flute_page.html"
-  },
-  {
-    title: "6つのソナタOp.2 第1巻（G-Dur, E-Moll, D-Dur）TWV40:101,104,102",
-    composer: "ゲオルク・フィリップ・テレマン",
-    era: "baroque",
-    link: "../works/telemann_sonatas_page.html"
-  },
-    {title: "《フルート・ソナタ ロ短調》Op.1-9 HWV 367b",
-    composer: "ゲオルク・フリードリヒ・ヘンデル",
-    era: "baroque",
-    link: "../works/handel_sonata_bmoll_page.html" 
-    },
-{title:"朝〜ぺール・ギュント組曲より",
-    composer: "エドヴァルド・グリーグ",
-    era: "romantic",
-    link: "../works/grieg_morning_page.html"
-  },
-];
-
+// 曲データは site-data.js で一元管理しています
+const songs = window.FLUTE_LIBRARY_DATA.works;
 const listEl = document.getElementById("songList");
 const searchBox = document.getElementById("searchBox");
 const sortSelect = document.getElementById("sortSelect");
 const eraFilter = document.getElementById("eraFilter");
-
-// 五十音順ソート用カタカナ抽出
-function toKana(str) {
-  return str.replace(/[^ぁ-んァ-ン]/g, "");
-}
-
 function renderList() {
-  const keyword = searchBox.value.trim();
+  const keyword = searchBox.value.trim().toLowerCase();
   const era = eraFilter.value;
   const sortType = sortSelect.value;
-
   let filtered = songs.filter(song =>
     (era === "all" || song.era === era) &&
-    song.title.includes(keyword)
+    (song.title.toLowerCase().includes(keyword) ||
+     song.composer.toLowerCase().includes(keyword) ||
+     song.kana.includes(keyword) ||
+     (song.aliases || []).some(a => a.toLowerCase().includes(keyword)))
   );
-
-  // ソート
-  filtered.sort((a, b) => {
-    if (sortType === "az") {
-      return a.title.localeCompare(b.title, 'en');
-    } else {
-      return toKana(a.title).localeCompare(toKana(b.title), 'ja');
-    }
-  });
-
-  // 出力
-  listEl.innerHTML = filtered.map(song => `
-    <div class="song-item" onclick="location.href='${song.link}'">
-      <strong>${song.title}</strong><br>
-      <span style="font-size:0.9rem; color:#777;">${song.composer}</span>
-    </div>
-  `).join("");
+  filtered.sort((a, b) => sortType === "az" ? a.title.localeCompare(b.title, "en") : a.kana.localeCompare(b.kana, "ja"));
+  listEl.innerHTML = filtered.length ? filtered.map(song => `
+    <div class="song-item" onclick="location.href='../${song.link}'">
+      <strong>${song.title}</strong>
+      <span class="list-meta">${song.composer} ／ ${song.eraLabel}</span>
+    </div>`).join("") : '<p class="list-empty">該当する曲がありません。</p>';
 }
-
-searchBox.addEventListener('input', renderList);
-sortSelect.addEventListener('change', renderList);
-eraFilter.addEventListener('change', renderList);
-
+searchBox.addEventListener("input", renderList);
+sortSelect.addEventListener("change", renderList);
+eraFilter.addEventListener("change", renderList);
 renderList();
 </script>
 
-<!-- 外部データにもできる -->
-<!-- <script src="song_list.js"></script> -->
 
+<!-- dictionary-nav -->
+<nav class="dictionary-nav" aria-label="関連ページ"><a href="../composers/composer_list_page.html">作曲家一覧</a><a href="../works/song_list_page.html">曲一覧</a><a href="../index.html">トップ</a></nav>
 </body>
 </html>
-

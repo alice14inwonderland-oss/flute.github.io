@@ -9,7 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
 
     <!-- 外部CSS を読み込む -->
-    <link rel="stylesheet" href="style.css?v=20261216c">
+    <link rel="stylesheet" href="style.css?v=20261216d">
 
     <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-SJJBPGTQ02"></script>
@@ -100,19 +100,14 @@
 -->
 
 
+    <script src="site-data.js"></script>
     <script>
-// 検索用データベース（追加OK）
-const songDatabase = [
-    { title: "ハンガリー田園幻想曲", url: "works/doppler_hungarian_fantasy_page.html" },
-    { title: "Hungarian Pastoral Fantasy", url: "works/doppler_hungarian_fantasy_page.html" },
-    { title: "アンダンテとロンド Op.25", url: "#" },
-    { title: "Andante and Rondo Op.25", url: "#" },
-    { title: "ファンタジー『リゴレット』 Op.38", url: "#" },
-    { title: "Fantasie on 'Rigoletto' Op.38", url: "#" },
-    { title: "24 Caprices, Op. 26", url: "works/boehm_24caprices_op26_page.html" },
-    { title: "24のカプリス Op.26", url: "works/boehm_24caprices_op26_page.html" },
-    { title: "ベーム 24カプリス", url: "works/boehm_24caprices_op26_page.html" }
-];
+// 検索用データベースは site-data.js で一元管理しています
+const songDatabase = (window.FLUTE_LIBRARY_DATA ? window.FLUTE_LIBRARY_DATA.works : []).flatMap(work => [
+    { title: work.title, url: work.link },
+    { title: work.composer + "《" + work.title + "》", url: work.link },
+    ...(work.aliases || []).map(alias => ({ title: alias, url: work.link }))
+]);
 
 
 function showSuggestions(value) {

@@ -118,7 +118,7 @@
     }
   </style>
   <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css?v=20261216c">
+  <link rel="stylesheet" href="../style.css?v=20261216d">
 </head>
 <body class="theme-cute">
 
@@ -148,76 +148,41 @@
 
 <div class="list" id="composerList"></div>
 
+<script src="../site-data.js"></script>
 <script>
-// --- 作曲家データ（★あとで200名をここに入れる） ---
-const composers = [
-  { name: "J.S.バッハ", era: "baroque", link: "../composers/bach-js.html" },
- // name: "C.Ph.E.バッハ", era: "baroque", link: "../composers/bach-cpe.html" },
-  { name: "ゲオルク・フィリップ・テレマン", era: "baroque", link: "../composers/telemann.html" },
-  { name: "アントニオ・ヴィヴァルディ", era: "baroque", link: "../composers/vivaldi.html" },
- //{name: "ドップラー", era: "romantic", link: "../composers/doppler.html" },
- {name: "カール・ライネッケ", era: "romantic", link: "../composers/reinecke.html" },
-//{name: "ドビュッシー", era: "french", link: "../composers/debussy.html" },
-//{name: "ラヴェル", era: "french", link: "../composers/ravel.html" },
- //{nam "イベール", era: "modern", link: "../composers/iber.html" },
- {name: "テオバルト・ベーム", era: "romantic", link: "../composers/boehm.html" },
- {name: "フランツ・ドップラー", era: "romantic", link: "../composers/f_doppler.html" },
- {name: "カール・ドップラー", era: "romantic", link: "../composers/k_doppler.html" },
- {name: "エドヴァルド・グリーグ", era: "romantic", link: "../composers/grieg.html" },
- {name: "八木澤 教司", era: "contemporary", link: "../composers/yagisawa.html" }, 
- { name: "マルセル・モイーズ", era: "modern", link: "../composers/moise.html" },  
- { name: "ジョルジュ・ビゼー", era: "romantic", link: "../composers/bizet.html" },
-{ name: "ゲオルク・フリードリヒ・ヘンデル", era: "baroque", link: "../composers/handel.html" },
- // ...（以下、他の作曲家データが続く）...
-
-];
-
+// 作曲家データは site-data.js で一元管理しています
+const composers = window.FLUTE_LIBRARY_DATA.composers;
 const listEl = document.getElementById("composerList");
 const searchBox = document.getElementById("searchBox");
 const sortSelect = document.getElementById("sortSelect");
 const eraFilter = document.getElementById("eraFilter");
 
-// 五十音ソート用の簡易カタカナ変換
-function toKana(str) {
-  return str.replace(/[^ぁ-んァ-ン]/g, "");
-}
-
 function renderList() {
-  const keyword = searchBox.value.trim();
+  const keyword = searchBox.value.trim().toLowerCase();
   const sortType = sortSelect.value;
   const era = eraFilter.value;
-
   let filtered = composers.filter(c =>
     (era === "all" || c.era === era) &&
-    c.name.includes(keyword)
+    (c.name.toLowerCase().includes(keyword) || c.nameEn.toLowerCase().includes(keyword) || c.kana.includes(keyword))
   );
-
-  // ソート
-  filtered.sort((a, b) => {
-    if (sortType === "az") {
-      return a.name.localeCompare(b.name, 'en');
-    } else {
-      return toKana(a.name).localeCompare(toKana(b.name), 'ja');
-    }
-  });
-
-  // 出力
-  listEl.innerHTML = filtered.map(c => `
-    <div class="composer-item" onclick="location.href='${c.link}'">
-      ${c.name}
-    </div>
-  `).join("");
+  filtered.sort((a, b) => sortType === "az"
+    ? a.nameEn.localeCompare(b.nameEn, "en")
+    : a.kana.localeCompare(b.kana, "ja"));
+  listEl.innerHTML = filtered.length ? filtered.map(c => `
+    <div class="composer-item" onclick="location.href='../${c.link}'">
+      <strong>${c.name}</strong>
+      <span class="list-meta">${c.nameEn} ／ ${c.years} ／ ${c.eraLabel}</span>
+    </div>`).join("") : '<p class="list-empty">該当する作曲家がありません。</p>';
 }
-
-searchBox.addEventListener('input', renderList);
-sortSelect.addEventListener('change', renderList);
-eraFilter.addEventListener('change', renderList);
-
+searchBox.addEventListener("input", renderList);
+sortSelect.addEventListener("change", renderList);
+eraFilter.addEventListener("change", renderList);
 renderList();
 </script>
 
-<script src="composer_list.js"></script>
 
 
+<!-- dictionary-nav -->
+<nav class="dictionary-nav" aria-label="関連ページ"><a href="../composers/composer_list_page.html">作曲家一覧</a><a href="../works/song_list_page.html">曲一覧</a><a href="../index.html">トップ</a></nav>
 </body>
 </html>

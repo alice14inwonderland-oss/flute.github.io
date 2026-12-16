@@ -1814,3 +1814,76 @@ body:not(.home-page) .back-link a:hover {
     border-color: var(--theme-accent);
     color: var(--theme-deep);
 }
+
+/* ===== 辞書ページ共通パーツ（基本情報・目次・関連ナビ） ===== */
+body:not(.home-page) .dictionary-info,
+body:not(.home-page) .dictionary-toc {
+    background: var(--theme-box, #fff7fb);
+    border: 2px solid var(--theme-accent-soft, #f6c6d8);
+    border-radius: 20px;
+    padding: 18px 22px;
+    margin: 0 0 22px;
+}
+body:not(.home-page) .dictionary-info-title,
+body:not(.home-page) .dictionary-toc-title {
+    font-size: 1.05rem;
+    margin: 0 0 10px;
+    padding: 0;
+    border: none;
+    color: var(--theme-deep, #6b4a5a);
+}
+body:not(.home-page) .dictionary-info dl {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 8px 20px;
+    margin: 0;
+}
+body:not(.home-page) .dictionary-info dt {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--theme-accent, #d46a92);
+}
+body:not(.home-page) .dictionary-info dd { margin: 0; font-weight: 600; }
+body:not(.home-page) .dictionary-toc ol {
+    margin: 0;
+    padding-left: 1.4em;
+    columns: 2;
+    column-gap: 32px;
+}
+body:not(.home-page) .dictionary-toc li { margin: 3px 0; break-inside: avoid; }
+body:not(.home-page) .dictionary-toc a { color: inherit; text-decoration: none; }
+body:not(.home-page) .dictionary-toc a:hover { text-decoration: underline; }
+body:not(.home-page) .dictionary-nav {
+    max-width: 900px;
+    margin: 8px auto 44px;
+    padding: 0 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+body:not(.home-page) .dictionary-nav a {
+    display: inline-block;
+    padding: 9px 18px;
+    border-radius: 999px;
+    background: #ffffff;
+    border: 2px solid var(--theme-accent-soft, #f6c6d8);
+    color: var(--theme-deep, #6b4a5a);
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 8px 20px var(--theme-shadow, rgba(212,106,146,0.18));
+}
+body:not(.home-page) .dictionary-nav a:hover {
+    border-color: var(--theme-accent, #d46a92);
+}
+body:not(.home-page) .list-meta {
+    display: block;
+    font-size: 0.88rem;
+    font-weight: 400;
+    opacity: 0.75;
+    margin-top: 2px;
+}
+body:not(.home-page) .list-empty { text-align: center; opacity: 0.7; padding: 18px 0; }
+@media (max-width: 640px) {
+    body:not(.home-page) .dictionary-toc ol { columns: 1; }
+}
