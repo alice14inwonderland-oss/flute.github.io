@@ -20,7 +20,7 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "フルート・ソナタ ロ短調 Op.1-9 HWV 367b", composer: "ゲオルク・フリードリヒ・ヘンデル", kana: "ふるーとそなた", era: "baroque", eraLabel: "バロック", link: "works/handel_sonata_b_minor_page.html", genres: ["sonata"], aliases: ["ヘンデル ソナタ ロ短調", "Handel Sonata B minor"] },
     { title: "6つのソナタ Op.2 第1巻 TWV 40:101, 104, 102", composer: "ゲオルク・フィリップ・テレマン", kana: "むっつのそなた", era: "baroque", eraLabel: "バロック", link: "works/telemann_sonatas_page.html", genres: ["duo", "sonata"], aliases: ["テレマン ソナタ", "Telemann Sonatas Op.2"] },
     { title: "フルート協奏曲 ヘ長調《海の嵐》RV 433", composer: "アントニオ・ヴィヴァルディ", kana: "うみのあらし", era: "baroque", eraLabel: "バロック", link: "works/Vivaldi_uminoarasi_page.html", genres: ["concerto"], aliases: ["海の嵐", "La tempesta di mare", "Vivaldi RV 433"] },
-    { title: "24のカプリス・エチュード Op.26", composer: "テオバルト・ベーム", kana: "かぷりす", era: "romantic", eraLabel: "ロマン派", link: "works/boehm_24caprices_op26_page.html", genres: ["solo-etude"], aliases: ["24 Caprices Op.26", "ベーム カプリス"] },
+    { title: "24のカプリス・エチュード Op.26", composer: "テオバルト・ベーム", kana: "かぷりす", era: "romantic", eraLabel: "ロマン派", link: "works/boehm_24caprices_op26_page.html", genres: ["solo-etude", "method"], aliases: ["24 Caprices Op.26", "ベーム カプリス"] },
     { title: "アンダンテとロンド Op.25", composer: "フランツ・ドップラー", kana: "あんだんてとろんど", era: "romantic", eraLabel: "ロマン派", link: "works/doppler_andanterondo_page.html", genres: ["duo", "piano"], aliases: ["Andante and Rondo Op.25"] },
     { title: "ハンガリー小二重奏曲 Op.36", composer: "フランツ・ドップラー", kana: "はんがりーしょうにじゅうそうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/doppler_duettino_hongrois36_page.html", genres: ["duo", "piano"], aliases: ["Duettino hongrois Op.36"] },
     { title: "ハンガリー田園幻想曲 Op.26", composer: "フランツ・ドップラー", kana: "はんがりーでんえんげんそうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/doppler_hungarian_fantasy_page.html", genres: ["piano"], aliases: ["Hungarian Pastoral Fantasy", "Fantaisie pastorale hongroise"] },
@@ -28,7 +28,12 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "朝〜《ペール・ギュント》組曲より", composer: "エドヴァルド・グリーグ", kana: "あさ", era: "romantic", eraLabel: "ロマン派", link: "works/grieg_morning_page.html", genres: ["orchestra"], aliases: ["グリーグ 朝", "Morning Mood", "Peer Gynt"] },
     { title: "Enseignement Complet de la Flûte", composer: "マルセル・モイーズ", kana: "あんせーにゅまん", era: "modern", eraLabel: "20世紀", link: "works/enseignement_complet_de_la_flute_page.html", genres: ["method"], aliases: ["モイーズ 教本", "Moyse Enseignement"] },
     { title: "ジュエリーズ", composer: "八木澤 教司", kana: "じゅえりーず", era: "contemporary", eraLabel: "現代", link: "works/yagisawa_jewelry.html", genres: ["ensemble"], aliases: ["Jewelries", "八木澤 ジュエリーズ"] },
-    { title: "トリプルあいす", composer: "八木澤 教司", kana: "とりぷるあいす", era: "contemporary", eraLabel: "現代", link: "works/yagisawa_tripleice.html", genres: ["ensemble"], aliases: ["Triple Ice", "八木澤 トリプルあいす"] }
+    { title: "トリプルあいす", composer: "八木澤 教司", kana: "とりぷるあいす", era: "contemporary", eraLabel: "現代", link: "works/yagisawa_tripleice.html", genres: ["ensemble"], aliases: ["Triple Ice", "八木澤 トリプルあいす"] },
+    { title: "17のメカニズム日課大練習", composer: "ポール・タファネル＆フィリップ・ゴーベール", kana: "じゅうななのめかにずむ", era: "modern", eraLabel: "20世紀", link: "works/taffanel_gaubert_17_page.html", genres: ["method", "solo-etude"], aliases: ["タファネル ゴーベール", "Taffanel Gaubert 17"] },
+    { title: "35の練習曲 Op.33", composer: "エルネスト・ケーラー", kana: "さんじゅうごのれんしゅうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/kohler_35_op33_page.html", genres: ["method", "solo-etude"], aliases: ["ケーラー 練習曲", "Kohler Op.33"] },
+    { title: "24の練習曲 Op.21", composer: "ヨアヒム・アンデルセン", kana: "にじゅうよんのれんしゅうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/andersen_24_op21_page.html", genres: ["method", "solo-etude"], aliases: ["アンデルセン 練習曲", "Andersen Op.21"] },
+    { title: "20の小練習曲 Op.132", composer: "ジュゼッペ・ガリボルディ", kana: "にじゅっこのしょうれんしゅうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/gariboldi_20_op132_page.html", genres: ["method", "solo-etude"], aliases: ["ガリボルディ 練習曲", "Gariboldi Op.132"] },
+    { title: "音階と分散和音〜480の技術練習", composer: "マルセル・モイーズ", kana: "おんかいとぶんさんわおん", era: "modern", eraLabel: "20世紀", link: "works/moyse_gammes_arpeges_page.html", genres: ["method", "solo-etude"], aliases: ["モイーズ 音階", "Gammes et arpèges"] },
   ],
   genres: [
     { id: "piano", label: "フルートとピアノ", description: "ピアノ伴奏で演奏する定番レパートリー" },
