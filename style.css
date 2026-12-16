@@ -2001,3 +2001,42 @@ body:not(.home-page) img { filter: saturate(0.94) brightness(0.99); }
 #resultSection{scroll-margin-top:16px;border-radius:20px}
 #resultSection.is-flash{animation:genreFlash 1.2s ease}
 @keyframes genreFlash{0%{background:rgba(248,200,220,.55)}100%{background:transparent}}
+
+/* ===== スマホ表示の調整 ===== */
+@media (max-width: 640px) {
+    body:not(.home-page) h1 { font-size: 1.55rem; line-height: 1.35; text-wrap: balance; }
+    body:not(.home-page) h2 { text-wrap: balance; }
+    body:not(.home-page) img { max-width: 100%; }
+    /* 肖像写真＋情報の横並びを縦積みに */
+    body:not(.home-page) .image-block {
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        text-align: center;
+    }
+    body:not(.home-page) .image-wrapper img { width: 160px; height: 160px; margin: 0 auto 8px; }
+    body:not(.home-page) .info-block { text-align: left; width: 100%; }
+    /* 基本情報は2列まで */
+    body:not(.home-page) .dictionary-info dl { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
+    /* 目次リンクをタップしやすく */
+    body:not(.home-page) .dictionary-toc li { margin: 0; }
+    body:not(.home-page) .dictionary-toc a { display: block; padding: 10px 4px; }
+    /* 表は文字を少し小さく、語中改行を抑える */
+    body:not(.home-page) table { font-size: 0.92rem; }
+    body:not(.home-page) td, body:not(.home-page) th { padding: 8px 6px; overflow-wrap: break-word; }
+    /* 旧アフィリエイト表（固定幅504px）をはみ出させない */
+    body:not(.home-page) .affiliate-wrap { padding: 0 12px; }
+    body:not(.home-page) .affiliate-wrap table,
+    body:not(.home-page) .affiliate-wrap div { width: 100% !important; max-width: 100%; box-sizing: border-box; }
+    /* 楽譜カード */
+    .score-affiliate-card { gap: 12px; padding: 12px; }
+    .score-affiliate-card img { width: 84px; }
+    .score-affiliate-btn { padding: 10px 20px; font-size: 14px; }
+    .score-affiliate-note { font-size: 12px; color: #777; }
+    /* ジャンル案内・一覧メタ */
+    .genre-hint { text-wrap: balance; text-align: center; }
+    body:not(.home-page) .genre-main { padding: 10px 12px 20px; }
+    body:not(.home-page) .genre-grid { grid-template-columns: 1fr; }
+    body:not(.home-page) .dictionary-nav a { padding: 12px 16px; }
+    body:not(.home-page) .list-meta { opacity: 0.85; }
+}
