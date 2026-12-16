@@ -1937,3 +1937,49 @@ body:not(.home-page) .genre-list {
     padding: 14px 22px;
     box-shadow: 0 10px 24px var(--theme-shadow, rgba(212,106,146,0.16));
 }
+
+/* ===== 眩しさを抑えた、目にやさしい明るさ ===== */
+/* トップページ: 背景のグラデーションと白い面を、温かみのある生成り寄りに */
+.home-page {
+    background:
+        radial-gradient(circle at 12% 10%, rgba(240, 220, 170, 0.42), transparent 18rem),
+        radial-gradient(circle at 88% 24%, rgba(178, 212, 198, 0.42), transparent 20rem),
+        linear-gradient(145deg, #f7f2e8 0%, #f1f3ec 52%, #e7efe9 100%);
+}
+.home-page .search-box-section,
+.home-page .card,
+.home-page .suggestions-box,
+.home-page .access-counter-fixed {
+    background: rgba(253, 250, 244, 0.94);
+}
+.home-page .autocomplete-wrapper input {
+    background:
+        linear-gradient(90deg, transparent 0 44px, #fdfaf4 44px),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23789a90' stroke-width='2'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-4-4'/%3E%3C/svg%3E") no-repeat 18px center / 20px,
+        #fdfaf4;
+}
+.home-page img { filter: saturate(0.92) brightness(0.985); }
+
+/* 下層ページ: ページ背景を少し落とし、本文カードは真っ白から生成りへ。
+   テーマごとの色味はヘッダー・見出し・アクセントに残します */
+body:not(.home-page) {
+    --theme-page-a: #f6f1e9;
+    --theme-page-b: #f3efe6;
+    --theme-page-c: #e9efe9;
+    color: #403b36;
+}
+body:not(.home-page) .container,
+body:not(.home-page) .baroque-container,
+body:not(.home-page) .list,
+body:not(.home-page) .controls,
+body:not(.home-page) .genre-list,
+body:not(.home-page) .genre-card-item,
+body:not(.home-page) .dictionary-nav a,
+body:not(.home-page) .back-link a {
+    background: #fdfaf4;
+}
+body:not(.home-page) .genre-card-item.is-selected { background: var(--theme-box, #f7ecef); }
+body:not(.home-page) input,
+body:not(.home-page) select,
+body:not(.home-page) textarea { background: #fdfaf4; }
+body:not(.home-page) img { filter: saturate(0.94) brightness(0.99); }
