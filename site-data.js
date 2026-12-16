@@ -14,7 +14,17 @@ window.FLUTE_LIBRARY_DATA = {
     { name: "ジョルジュ・ビゼー", nameEn: "Georges Bizet", kana: "びぜー", era: "romantic", eraLabel: "ロマン派", years: "1838–1875", link: "composers/bizet.html" },
     { name: "エドヴァルド・グリーグ", nameEn: "Edvard Grieg", kana: "ぐりーぐ", era: "romantic", eraLabel: "ロマン派", years: "1843–1907", link: "composers/grieg.html" },
     { name: "マルセル・モイーズ", nameEn: "Marcel Moyse", kana: "もいーず", era: "modern", eraLabel: "20世紀", years: "1889–1984", link: "composers/moise.html" },
-    { name: "八木澤 教司", nameEn: "Satoshi Yagisawa", kana: "やぎさわ", era: "contemporary", eraLabel: "現代", years: "1975–", link: "composers/yagisawa.html" }
+    { name: "八木澤 教司", nameEn: "Satoshi Yagisawa", kana: "やぎさわ", era: "contemporary", eraLabel: "現代", years: "1975–", link: "composers/yagisawa.html" },
+    { name: "ヴォルフガング・アマデウス・モーツァルト", nameEn: "Wolfgang Amadeus Mozart", kana: "もーつぁると", era: "classical", eraLabel: "古典派", years: "1756–1791", link: "composers/mozart.html" },
+    { name: "フェリックス・メンデルスゾーン", nameEn: "Felix Mendelssohn", kana: "めんでるすぞーん", era: "romantic", eraLabel: "ロマン派", years: "1809–1847", link: "composers/mendelssohn.html" },
+    { name: "クロード・ドビュッシー", nameEn: "Claude Debussy", kana: "どびゅっしー", era: "impressionist", eraLabel: "近代", years: "1862–1918", link: "composers/debussy.html" },
+    { name: "ジャック・イベール", nameEn: "Jacques Ibert", kana: "いべーる", era: "modern", eraLabel: "20世紀", years: "1890–1962", link: "composers/ibert.html" },
+    { name: "ポール・タファネル", nameEn: "Paul Taffanel", kana: "たふぁねる", era: "romantic", eraLabel: "ロマン派", years: "1844–1908", link: "composers/taffanel.html" },
+    { name: "フィリップ・ゴーベール", nameEn: "Philippe Gaubert", kana: "ごーべーる", era: "modern", eraLabel: "20世紀", years: "1879–1941", link: "composers/gaubert.html" },
+    { name: "エルネスト・ケーラー", nameEn: "Ernesto Köhler", kana: "けーらー", era: "romantic", eraLabel: "ロマン派", years: "1849–1907", link: "composers/kohler.html" },
+    { name: "ヨアヒム・アンデルセン", nameEn: "Joachim Andersen", kana: "あんでるせん", era: "romantic", eraLabel: "ロマン派", years: "1847–1909", link: "composers/andersen.html" },
+    { name: "ジュゼッペ・ガリボルディ", nameEn: "Giuseppe Gariboldi", kana: "がりぼるでぃ", era: "romantic", eraLabel: "ロマン派", years: "1833–1905", link: "composers/gariboldi.html" }
+
   ],
   works: [
     { title: "フルート・ソナタ ロ短調 Op.1-9 HWV 367b", composer: "ゲオルク・フリードリヒ・ヘンデル", kana: "ふるーとそなた", era: "baroque", eraLabel: "バロック", link: "works/handel_sonata_b_minor_page.html", genres: ["sonata"], aliases: ["ヘンデル ソナタ ロ短調", "Handel Sonata B minor"] },
