@@ -23,7 +23,8 @@ window.FLUTE_LIBRARY_DATA = {
     { name: "フィリップ・ゴーベール", nameEn: "Philippe Gaubert", kana: "ごーべーる", era: "modern", eraLabel: "20世紀", years: "1879–1941", link: "composers/gaubert.html" },
     { name: "エルネスト・ケーラー", nameEn: "Ernesto Köhler", kana: "けーらー", era: "romantic", eraLabel: "ロマン派", years: "1849–1907", link: "composers/kohler.html" },
     { name: "ヨアヒム・アンデルセン", nameEn: "Joachim Andersen", kana: "あんでるせん", era: "romantic", eraLabel: "ロマン派", years: "1847–1909", link: "composers/andersen.html" },
-    { name: "ジュゼッペ・ガリボルディ", nameEn: "Giuseppe Gariboldi", kana: "がりぼるでぃ", era: "romantic", eraLabel: "ロマン派", years: "1833–1905", link: "composers/gariboldi.html" }
+    { name: "ジュゼッペ・ガリボルディ", nameEn: "Giuseppe Gariboldi", kana: "がりぼるでぃ", era: "romantic", eraLabel: "ロマン派", years: "1833–1905", link: "composers/gariboldi.html" },
+    { name: "ピョートル・チャイコフスキー", nameEn: "Pyotr Ilyich Tchaikovsky", kana: "ちゃいこふすきー", era: "romantic", eraLabel: "ロマン派", years: "1840–1893", link: "composers/tchaikovsky.html" }
 
   ],
   works: [
@@ -48,6 +49,7 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "フルート協奏曲", composer: "ジャック・イベール", kana: "ふるーときょうそうきょく", era: "modern", eraLabel: "20世紀", link: "works/ibert_concerto_page.html", genres: ["concerto"], aliases: ["イベール 協奏曲", "Ibert flute concerto"] },
     { title: "牧神の午後への前奏曲", composer: "クロード・ドビュッシー", kana: "ぼくしんのごごへのぜんそうきょく", era: "impressionist", eraLabel: "近代", link: "works/debussy_faune_page.html", genres: ["orchestra"], aliases: ["ドビュッシー 牧神", "Prelude to the Afternoon of a Faun"] },
     { title: "スケルツォ〜《真夏の夜の夢》Op.61より", composer: "フェリックス・メンデルスゾーン", kana: "すけるつぉ", era: "romantic", eraLabel: "ロマン派", link: "works/mendelssohn_scherzo_page.html", genres: ["orchestra"], aliases: ["メンデルスゾーン スケルツォ", "Mendelssohn Scherzo"] },
+    { title: "バレエ音楽《くるみ割り人形》Op.71", composer: "ピョートル・チャイコフスキー", kana: "くるみわりにんぎょう", era: "romantic", eraLabel: "ロマン派", link: "works/tchaikovsky_nutcracker_page.html", genres: ["orchestra"], aliases: ["くるみ割り人形", "葦笛の踊り", "チャイコフスキー", "The Nutcracker", "Dance of the Reed Flutes"] },
   ],
   genres: [
     { id: "piano", label: "フルートとピアノ", description: "ピアノ伴奏で演奏する定番レパートリー" },
