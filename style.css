@@ -1995,3 +1995,9 @@ body:not(.home-page) img { filter: saturate(0.94) brightness(0.99); }
 .score-affiliate-name{font-weight:bold;line-height:1.5}
 .score-affiliate-btn{display:inline-block;background:#bf0000;color:#fff;font-size:13px;font-weight:bold;padding:7px 18px;border-radius:16px;width:fit-content}
 .score-affiliate-note{font-size:11px;color:#999}
+
+/* ジャンルページ：一覧への誘導 */
+.genre-hint{display:inline-block;background:#fdfaf4;border:1px dashed #e8a2b8;color:#b45a78;border-radius:999px;padding:6px 16px;font-size:14px;font-weight:bold;margin-top:8px}
+#resultSection{scroll-margin-top:16px;border-radius:20px}
+#resultSection.is-flash{animation:genreFlash 1.2s ease}
+@keyframes genreFlash{0%{background:rgba(248,200,220,.55)}100%{background:transparent}}

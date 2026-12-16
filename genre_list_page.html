@@ -13,13 +13,14 @@
     gtag('config', 'G-SJJBPGTQ02');
   </script>
   <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261216n">
+  <link rel="stylesheet" href="style.css?v=20261216o">
 </head>
 <body class="theme-cute">
 
 <header>
   <h1>ジャンルから探す</h1>
   <p>時代・編成でフルート作品をチェック</p>
+  <p class="genre-hint">♪ カードを押すと、下に作品一覧が表示されます ↓</p>
 </header>
 
 <main class="genre-main">
@@ -33,7 +34,7 @@
     <div class="genre-grid" id="genreGrid"></div>
   </section>
 
-  <section aria-label="作品一覧">
+  <section aria-label="作品一覧" id="resultSection">
     <h2 class="genre-heading" id="resultTitle">すべての作品</h2>
     <div class="list genre-list" id="workList"></div>
   </section>
@@ -80,6 +81,11 @@ function renderCards() {
       history.replaceState(null, "", selected.type === "all" ? location.pathname : "#" + selected.type + "-" + selected.id);
       renderCards();
       renderWorks();
+      const resultSection = document.getElementById("resultSection");
+      resultSection.scrollIntoView({ behavior: "smooth", block: "start" });
+      resultSection.classList.remove("is-flash");
+      void resultSection.offsetWidth;
+      resultSection.classList.add("is-flash");
     });
   });
 }
