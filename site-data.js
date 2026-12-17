@@ -26,6 +26,7 @@ window.FLUTE_LIBRARY_DATA = {
     { name: "ジュゼッペ・ガリボルディ", nameEn: "Giuseppe Gariboldi", kana: "がりぼるでぃ", era: "romantic", eraLabel: "ロマン派", years: "1833–1905", link: "composers/gariboldi.html" },
     { name: "ガブリエル・フォーレ", nameEn: "Gabriel Fauré", kana: "ふぉーれ", era: "impressionist", eraLabel: "近代", years: "1845–1924", link: "composers/faure.html" },
     { name: "トレバー・ワイ", nameEn: "Trevor Wye", kana: "とればーわい", era: "modern", eraLabel: "20世紀", years: "1935–", link: "composers/trevor_wye.html" },
+    { name: "グスタフ・ホルスト", nameEn: "Gustav Holst", kana: "ほるすと", era: "modern", eraLabel: "20世紀", years: "1874–1934", link: "composers/holst.html" },
     { name: "ピョートル・チャイコフスキー", nameEn: "Pyotr Ilyich Tchaikovsky", kana: "ちゃいこふすきー", era: "romantic", eraLabel: "ロマン派", years: "1840–1893", link: "composers/tchaikovsky.html" }
 
   ],
@@ -59,7 +60,9 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "26の小カプリス Op.37", composer: "ヨアヒム・アンデルセン", kana: "にじゅうろくのしょうかぷりす", era: "romantic", eraLabel: "ロマン派", link: "works/andersen_26_op37_page.html", genres: ["method", "solo-etude"], aliases: ["アンデルセン Op.37"] },
     { title: "25のロマンティックな練習曲 Op.66", composer: "エルネスト・ケーラー", kana: "にじゅうごのろまんてぃっくなれんしゅうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/kohler_25_op66_page.html", genres: ["method", "solo-etude"], aliases: ["ケーラー Op.66"] },
     { title: "ソノリテについて", composer: "マルセル・モイーズ", kana: "そのりてについて", era: "modern", eraLabel: "20世紀", link: "works/moyse_sonorite_page.html", genres: ["method"], aliases: ["De la Sonorité", "モイーズ ソノリテ"] },
-    { title: "フルート奏法（Practice Books）", composer: "トレバー・ワイ", kana: "ふるーとそうほう", era: "modern", eraLabel: "20世紀", link: "works/trevor_wye_practice_page.html", genres: ["method"], aliases: ["トレバー・ワイ フルート奏法"] }
+    { title: "フルート奏法（Practice Books）", composer: "トレバー・ワイ", kana: "ふるーとそうほう", era: "modern", eraLabel: "20世紀", link: "works/trevor_wye_practice_page.html", genres: ["method"], aliases: ["トレバー・ワイ フルート奏法"] },
+    { title: "組曲《惑星》より「木星」", composer: "グスタフ・ホルスト", kana: "わくせい もくせい", era: "modern", eraLabel: "20世紀", link: "works/holst_jupiter_page.html", genres: ["orchestra", "ensemble"], aliases: ["木星", "ジュピター", "Jupiter", "ホルスト 惑星"] },
+    { title: "ピッコロ協奏曲 ハ長調 RV443", composer: "アントニオ・ヴィヴァルディ", kana: "ぴっころきょうそうきょく", era: "baroque", eraLabel: "バロック", link: "works/vivaldi_piccolo_rv443_page.html", genres: ["concerto", "ensemble"], aliases: ["RV443", "ヴィヴァルディ ピッコロ"] }
   ],
   genres: [
     { id: "piano", label: "フルートとピアノ", description: "ピアノ伴奏で演奏する定番レパートリー" },
