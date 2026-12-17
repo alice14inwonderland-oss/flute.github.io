@@ -25,6 +25,7 @@ window.FLUTE_LIBRARY_DATA = {
     { name: "ヨアヒム・アンデルセン", nameEn: "Joachim Andersen", kana: "あんでるせん", era: "romantic", eraLabel: "ロマン派", years: "1847–1909", link: "composers/andersen.html" },
     { name: "ジュゼッペ・ガリボルディ", nameEn: "Giuseppe Gariboldi", kana: "がりぼるでぃ", era: "romantic", eraLabel: "ロマン派", years: "1833–1905", link: "composers/gariboldi.html" },
     { name: "ガブリエル・フォーレ", nameEn: "Gabriel Fauré", kana: "ふぉーれ", era: "impressionist", eraLabel: "近代", years: "1845–1924", link: "composers/faure.html" },
+    { name: "トレバー・ワイ", nameEn: "Trevor Wye", kana: "とればーわい", era: "modern", eraLabel: "20世紀", years: "1935–", link: "composers/trevor_wye.html" },
     { name: "ピョートル・チャイコフスキー", nameEn: "Pyotr Ilyich Tchaikovsky", kana: "ちゃいこふすきー", era: "romantic", eraLabel: "ロマン派", years: "1840–1893", link: "composers/tchaikovsky.html" }
 
   ],
@@ -54,7 +55,11 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "シランクス", composer: "クロード・ドビュッシー", kana: "しらんくす", era: "impressionist", eraLabel: "近代", link: "works/debussy_syrinx_page.html", genres: ["solo-etude"], aliases: ["Syrinx", "ドビュッシー シランクス"] },
     { title: "シチリエンヌ Op.78", composer: "ガブリエル・フォーレ", kana: "しちりえんぬ", era: "impressionist", eraLabel: "近代", link: "works/faure_sicilienne_page.html", genres: ["piano"], aliases: ["Sicilienne", "フォーレ シチリエンヌ"] },
     { title: "マドリガル", composer: "フィリップ・ゴーベール", kana: "まどりがる", era: "modern", eraLabel: "20世紀", link: "works/gaubert_madrigal_page.html", genres: ["piano"], aliases: ["Madrigal", "ゴーベール マドリガル"] },
-    { title: "フルート協奏曲第2番 ニ長調 K.314", composer: "ヴォルフガング・アマデウス・モーツァルト", kana: "ふるーときょうそうきょく", era: "classical", eraLabel: "古典派", link: "works/mozart_concerto_d_k314_page.html", genres: ["concerto"], aliases: ["モーツァルト 協奏曲 K.314", "Mozart K.314"] }
+    { title: "フルート協奏曲第2番 ニ長調 K.314", composer: "ヴォルフガング・アマデウス・モーツァルト", kana: "ふるーときょうそうきょく", era: "classical", eraLabel: "古典派", link: "works/mozart_concerto_d_k314_page.html", genres: ["concerto"], aliases: ["モーツァルト 協奏曲 K.314", "Mozart K.314"] },
+    { title: "26の小カプリス Op.37", composer: "ヨアヒム・アンデルセン", kana: "にじゅうろくのしょうかぷりす", era: "romantic", eraLabel: "ロマン派", link: "works/andersen_26_op37_page.html", genres: ["method", "solo-etude"], aliases: ["アンデルセン Op.37"] },
+    { title: "25のロマンティックな練習曲 Op.66", composer: "エルネスト・ケーラー", kana: "にじゅうごのろまんてぃっくなれんしゅうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/kohler_25_op66_page.html", genres: ["method", "solo-etude"], aliases: ["ケーラー Op.66"] },
+    { title: "ソノリテについて", composer: "マルセル・モイーズ", kana: "そのりてについて", era: "modern", eraLabel: "20世紀", link: "works/moyse_sonorite_page.html", genres: ["method"], aliases: ["De la Sonorité", "モイーズ ソノリテ"] },
+    { title: "フルート奏法（Practice Books）", composer: "トレバー・ワイ", kana: "ふるーとそうほう", era: "modern", eraLabel: "20世紀", link: "works/trevor_wye_practice_page.html", genres: ["method"], aliases: ["トレバー・ワイ フルート奏法"] }
   ],
   genres: [
     { id: "piano", label: "フルートとピアノ", description: "ピアノ伴奏で演奏する定番レパートリー" },
