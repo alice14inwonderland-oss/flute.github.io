@@ -113,11 +113,11 @@
     <script src="site-data.js?v=20261217c"></script>
     <script>
 // 検索用データベースは site-data.js で一元管理しています
-const songDatabase = (window.FLUTE_LIBRARY_DATA ? window.FLUTE_LIBRARY_DATA.works : []).flatMap(work => [
-    { title: work.title, url: work.link },
-    { title: work.composer + "《" + work.title + "》", url: work.link },
-    ...(work.aliases || []).map(alias => ({ title: alias, url: work.link }))
-]);
+const songDatabase = (window.FLUTE_LIBRARY_DATA ? window.FLUTE_LIBRARY_DATA.works : []).map(work => ({
+    title: work.composer + " " + work.title,
+    url: work.link,
+    searchText: [work.title, work.composer, work.kana || "", ...(work.aliases || [])].join(" ").toLowerCase()
+}));
 
 
 function showSuggestions(value) {
@@ -128,7 +128,7 @@ function showSuggestions(value) {
 
     // 部分一致で候補を抽出
     const filtered = songDatabase.filter(song =>
-        song.title.toLowerCase().includes(value.toLowerCase())
+        song.searchText.includes(value.toLowerCase())
     );
 
     // 結果なし
