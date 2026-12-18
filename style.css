@@ -2066,3 +2066,6 @@ body:not(.home-page) img { filter: saturate(0.94) brightness(0.99); }
   .home-page .card h3 { font-size: 1.05rem; }
   .home-page .card-description { font-size: 0.85rem; }
 }
+
+/* トップカード画像を中央に */
+.home-page .composer-card-image { display: block; margin-left: auto; margin-right: auto; }
