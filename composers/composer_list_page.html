@@ -168,9 +168,7 @@ function renderList() {
     (era === "all" || c.era === era) &&
     (c.name.toLowerCase().includes(keyword) || c.nameEn.toLowerCase().includes(keyword) || c.kana.includes(keyword))
   );
-  filtered.sort((a, b) => sortType === "az"
-    ? a.nameEn.localeCompare(b.nameEn, "en")
-    : a.kana.localeCompare(b.kana, "ja"));
+  filtered.sort((a, b) => a.kana.localeCompare(b.kana, "ja"));
   listEl.innerHTML = filtered.length ? filtered.map(c => `
     <div class="composer-item" onclick="location.href='../${c.link}'">
       <strong>${c.name}</strong>
