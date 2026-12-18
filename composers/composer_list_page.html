@@ -137,17 +137,13 @@
 </header>
 
 <div class="controls">
-  <select id="sortSelect">
-    <option value="ja">五十音順</option>
-    <option value="az">A-Z（ローマ字）</option>
-  </select>
 
   <select id="eraFilter">
     <option value="all">すべての時代</option>
     <option value="baroque">バロック</option>
     <option value="classical">古典派</option>
     <option value="romantic">ロマン派</option>
-    <option value="french">フランス近代</option>
+    <option value="impressionist">近代</option>
     <option value="modern">20世紀</option>
     <option value="contemporary">現代</option>
   </select>
@@ -163,12 +159,10 @@
 const composers = window.FLUTE_LIBRARY_DATA.composers;
 const listEl = document.getElementById("composerList");
 const searchBox = document.getElementById("searchBox");
-const sortSelect = document.getElementById("sortSelect");
 const eraFilter = document.getElementById("eraFilter");
 
 function renderList() {
   const keyword = searchBox.value.trim().toLowerCase();
-  const sortType = sortSelect.value;
   const era = eraFilter.value;
   let filtered = composers.filter(c =>
     (era === "all" || c.era === era) &&
@@ -184,7 +178,6 @@ function renderList() {
     </div>`).join("") : '<p class="list-empty">該当する作曲家がありません。</p>';
 }
 searchBox.addEventListener("input", renderList);
-sortSelect.addEventListener("change", renderList);
 eraFilter.addEventListener("change", renderList);
 renderList();
 </script>

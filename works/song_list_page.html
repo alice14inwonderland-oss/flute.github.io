@@ -156,17 +156,13 @@
 </header>
 
 <div class="controls">
-  <select id="sortSelect">
-    <option value="ja">五十音順</option>
-    <option value="az">A-Z（ローマ字）</option>
-  </select>
 
   <select id="eraFilter">
     <option value="all">すべての時代</option>
     <option value="baroque">バロック</option>
     <option value="classical">古典派</option>
     <option value="romantic">ロマン派</option>
-    <option value="french">フランス近代</option>
+    <option value="impressionist">近代</option>
     <option value="modern">20世紀</option>
     <option value="contemporary">現代</option>
   </select>
@@ -183,12 +179,10 @@
 const songs = window.FLUTE_LIBRARY_DATA.works;
 const listEl = document.getElementById("songList");
 const searchBox = document.getElementById("searchBox");
-const sortSelect = document.getElementById("sortSelect");
 const eraFilter = document.getElementById("eraFilter");
 function renderList() {
   const keyword = searchBox.value.trim().toLowerCase();
   const era = eraFilter.value;
-  const sortType = sortSelect.value;
   let filtered = songs.filter(song =>
     (era === "all" || song.era === era) &&
     (song.title.toLowerCase().includes(keyword) ||
@@ -196,7 +190,7 @@ function renderList() {
      song.kana.includes(keyword) ||
      (song.aliases || []).some(a => a.toLowerCase().includes(keyword)))
   );
-  filtered.sort((a, b) => sortType === "az" ? a.title.localeCompare(b.title, "en") : a.kana.localeCompare(b.kana, "ja"));
+  filtered.sort((a, b) => a.kana.localeCompare(b.kana, "ja"));
   listEl.innerHTML = filtered.length ? filtered.map(song => `
     <div class="song-item" onclick="location.href='../${song.link}'">
       <strong>${song.title}</strong>
@@ -204,7 +198,6 @@ function renderList() {
     </div>`).join("") : '<p class="list-empty">該当する曲がありません。</p>';
 }
 searchBox.addEventListener("input", renderList);
-sortSelect.addEventListener("change", renderList);
 eraFilter.addEventListener("change", renderList);
 renderList();
 </script>
