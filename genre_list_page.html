@@ -75,7 +75,7 @@ function renderWorks() {
   const filtered = data.works.filter(w =>
     (eraFilter.value === "all" || w.era === eraFilter.value) &&
     (genreFilter.value === "all" || (genreFilter.value === "etude-method" ? ((w.genres || []).includes("solo-etude") || (w.genres || []).includes("method")) : (w.genres || []).includes(genreFilter.value))) &&
-    (formFilter.value === "all" || (formFilter.value === "duo-piano" ? ((w.genres || []).includes("duo") && (w.genres || []).includes("piano")) : (w.genres || []).includes(formFilter.value))) &&
+    (formFilter.value === "all" || (formFilter.value === "duo-piano" ? ((w.genres || []).includes("duo") && (w.genres || []).includes("piano")) : formFilter.value === "duo" ? ((w.genres || []).includes("duo") && !(w.genres || []).includes("piano")) : (w.genres || []).includes(formFilter.value))) &&
     (!keyword || w.title.toLowerCase().includes(keyword) || w.composer.toLowerCase().includes(keyword) || (w.kana || "").includes(keyword) || (w.aliases || []).some(a => a.toLowerCase().includes(keyword)))
   );
   resultTitle.textContent = "作品一覧（" + filtered.length + "曲）";
