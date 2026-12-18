@@ -2052,3 +2052,8 @@ body:not(.home-page) img { filter: saturate(0.94) brightness(0.99); }
 .composer-portrait{text-align:center;margin:24px 0}
 .composer-portrait img{width:200px;max-width:70%;height:auto;border-radius:16px;box-shadow:0 6px 18px rgba(0,0,0,.15)}
 .composer-portrait figcaption{font-size:.82rem;opacity:.75;margin-top:8px}
+
+/* 検索候補が下のカードに被って見えないよう、候補を最前面に */
+.home-page .search-box-section{position:relative;z-index:30}
+.home-page .suggestions-box{z-index:40;background:#fdfaf4;max-height:320px;overflow-y:auto}
+.home-page .search-section{position:relative;z-index:1}
