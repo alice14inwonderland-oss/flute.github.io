@@ -33,6 +33,7 @@
 </header>
 
 <main class="genre-main">
+  <div class="controls"><input type="text" id="genreSearch" placeholder="曲名・作曲家名で検索..."></div>
   <section aria-label="時代から探す">
     <h2 class="genre-heading">時代から探す</h2>
     <div class="genre-grid" id="eraGrid"></div>
@@ -60,6 +61,7 @@ const eraGrid = document.getElementById("eraGrid");
 const genreGrid = document.getElementById("genreGrid");
 const workList = document.getElementById("workList");
 const resultTitle = document.getElementById("resultTitle");
+const genreSearch = document.getElementById("genreSearch");
 let selected = { type: "all", id: "all", label: "すべての作品" };
 
 function countFor(type, id) {
@@ -100,9 +102,11 @@ function renderCards() {
 }
 
 function renderWorks() {
+  const keyword = genreSearch.value.trim().toLowerCase();
   const filtered = data.works.filter(w =>
-    selected.type === "all" ||
-    (selected.type === "era" ? w.era === selected.id : (w.genres || []).includes(selected.id))
+    (selected.type === "all" ||
+    (selected.type === "era" ? w.era === selected.id : (w.genres || []).includes(selected.id))) &&
+    (!keyword || w.title.toLowerCase().includes(keyword) || w.composer.toLowerCase().includes(keyword) || (w.kana || "").includes(keyword) || (w.aliases || []).some(a => a.toLowerCase().includes(keyword)))
   );
   resultTitle.textContent = selected.label + "（" + filtered.length + "曲）";
   workList.innerHTML = filtered.length ? filtered.map(work => `
@@ -122,6 +126,7 @@ if ((hashType === "era" || hashType === "genre") && hashId) {
     selected = { type: hashType, id: found.id, label: hashType === "era" ? found.label + "の作品" : found.label };
   }
 }
+genreSearch.addEventListener("input", renderWorks);
 renderCards();
 renderWorks();
 </script>
