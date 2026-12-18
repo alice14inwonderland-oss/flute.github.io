@@ -197,6 +197,19 @@
 <body class="theme-cute">
   <header><h1>音楽用語・豆知識</h1><p>曲の紹介に出てくる言葉をやさしく解説</p></header>
   <div class="container">
+<p><input type="search" id="glossarySearch" placeholder="用語を検索（例：ミロンガ）" aria-label="用語を検索" style="width:100%;padding:12px 16px;border-radius:999px;border:2px solid #f3c6d3;font-size:1rem;box-sizing:border-box;"></p>
+<p id="glossaryNoResult" style="display:none;">見つかりませんでした。別の言葉で試してみてください♪</p>
+<script>
+document.getElementById('glossarySearch').addEventListener('input',function(){
+  var q=this.value.trim().toLowerCase(); var shown=0;
+  document.querySelectorAll('h2[id^="term-"]').forEach(function(h){
+    var body=h.nextElementSibling;
+    var hit=!q||(h.textContent+' '+(body?body.textContent:'')).toLowerCase().includes(q);
+    h.style.display=hit?'':'none'; if(body)body.style.display=hit?'':'none'; if(hit)shown++;
+  });
+  document.getElementById('glossaryNoResult').style.display=shown?'none':'';
+});
+</script>
 <nav class="dictionary-toc" aria-label="目次"><h2 class="dictionary-toc-title">目次</h2><ol><li><a href="#term-0">ミロンガ（Milonga）</a></li><li><a href="#term-1">ハバネラ（Habanera）</a></li><li><a href="#term-2">シチリエンヌ（Sicilienne）</a></li><li><a href="#term-3">マドリガル（Madrigal）</a></li><li><a href="#term-4">バラード（Ballade）</a></li><li><a href="#term-5">ロンド（Rondo）</a></li><li><a href="#term-6">カプリス（Caprice）</a></li><li><a href="#term-7">ソノリテ（Sonorité）</a></li><li><a href="#term-8">シンコペーション</a></li><li><a href="#term-9">ヴィルトゥオーゾ（Virtuoso）</a></li><li><a href="#term-10">カデンツァ（Cadenza）</a></li><li><a href="#term-11">スケルツォ（Scherzo）</a></li><li><a href="#term-12">ワルツ（Waltz）</a></li><li><a href="#term-13">フーガ（Fugue）</a></li><li><a href="#term-14">間奏曲（Intermezzo）</a></li><li><a href="#term-15">アンダンテ（Andante）</a></li></ol></nav>
 <h2 id="term-0">ミロンガ（Milonga）</h2><p>アルゼンチンやウルグアイの舞曲で、タンゴの前身のひとつ。軽快な2/4拍子にシンコペーション（拍のずれたアクセント）が効いた、弾むようなリズムが特徴です。伊藤康英《フルーツ・パフェ》第2曲「マロン・ミロンガ」は、このリズムで栗のスイーツを描いています。</p><h2 id="term-1">ハバネラ（Habanera）</h2><p>キューバ起源の舞曲。ミロンガやタンゴのリズムのルーツのひとつで、ビゼー《カルメン》の「ハバネラ」でもおなじみです。</p><h2 id="term-2">シチリエンヌ（Sicilienne）</h2><p>シチリア風の、ゆったり揺れるような舞曲。付点のリズムが波のように揺れるのが特徴で、フォーレ《シチリエンヌ》が有名です。</p><h2 id="term-3">マドリガル（Madrigal）</h2><p>もともとはルネサンス期の声楽曲。のちに、歌うような抒情的な小品の題名としても使われました。ゴーベール《マドリガル》はその例です。</p><h2 id="term-4">バラード（Ballade）</h2><p>物語を語るような曲。詩や伝説を題材にした、劇的で歌心のある作品につけられる題名です。</p><h2 id="term-5">ロンド（Rondo）</h2><p>同じ主題が何度も戻ってくる形式。ドップラー《アンダンテとロンド》の後半は、軽やかな主題が繰り返し現れます。</p><h2 id="term-6">カプリス（Caprice）</h2><p>気まぐれで自由な性格の曲。技巧的な練習曲の題名にも使われます。</p><h2 id="term-7">ソノリテ（Sonorité）</h2><p>フランス語で「響き・音色」。モイーズの教本『ソノリテについて』は、美しい音色づくりのための練習を集めたものです。</p><h2 id="term-8">シンコペーション</h2><p>拍の頭ではなく、ずれた位置にアクセントを置くリズムの工夫。音楽に弾みや推進力が生まれます。</p>
 <h2 id="term-9">ヴィルトゥオーゾ（Virtuoso）</h2><p>卓越した技巧を持つ演奏家、またその技巧を披露するような曲。ドップラー兄弟のような19世紀の名手たちが活躍しました。</p><h2 id="term-10">カデンツァ（Cadenza）</h2><p>協奏曲で、独奏者が自由に技巧を披露する部分。オーケストラが止まって、ソロだけが華やかに演奏します。</p><h2 id="term-11">スケルツォ（Scherzo）</h2><p>イタリア語で「冗談」。軽快でユーモラスな曲や楽章につけられる題名です。</p><h2 id="term-12">ワルツ（Waltz）</h2><p>3拍子の舞曲。シュトラウス2世《皇帝円舞曲》のように、優雅に回るようなリズムが特徴です。</p><h2 id="term-13">フーガ（Fugue）</h2><p>同じ主題を複数の声部が追いかけ合う対位法の形式。バッハ《小フーガ》で聴けます。</p><h2 id="term-14">間奏曲（Intermezzo）</h2><p>幕間などに演奏される短い曲。マスカーニ《カヴァレリア・ルスティカーナ》の間奏曲は特に有名です。</p><h2 id="term-15">アンダンテ（Andante）</h2><p>「歩くような速さで」という意味の速度記号。ゆったり穏やかなテンポです。</p><div class="motivation-box"><p class="motivation-title">♪ 練習したくなるポイント</p><p>言葉の意味が分かると、曲の表情がぐっとイメージしやすくなります。</p><p class="motivation-step"><strong>今日の小さな一歩（5分）：</strong>ミロンガのリズムを手拍子で刻んでみましょう。</p></div>
