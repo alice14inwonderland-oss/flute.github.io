@@ -28,6 +28,7 @@ window.FLUTE_LIBRARY_DATA = {
     { name: "トレバー・ワイ", nameEn: "Trevor Wye", kana: "とればーわい", era: "modern", eraLabel: "20世紀", years: "1935–", link: "composers/trevor_wye.html" },
     { name: "グスタフ・ホルスト", nameEn: "Gustav Holst", kana: "ほるすと", era: "modern", eraLabel: "20世紀", years: "1874–1934", link: "composers/holst.html" },
     { name: "ピョートル・チャイコフスキー", nameEn: "Pyotr Ilyich Tchaikovsky", kana: "ちゃいこふすきー", era: "romantic", eraLabel: "ロマン派", years: "1840–1893", link: "composers/tchaikovsky.html" },
+    { name: "伊藤康英", nameEn: "Yasuhide Ito", kana: "いとうやすひで", era: "contemporary", eraLabel: "現代", years: "1960–", link: "composers/ito_yasuhide.html" },
     { name: "ニコライ・リムスキー＝コルサコフ", nameEn: "Nikolai Rimsky-Korsakov", kana: "りむすきーこるさこふ", era: "romantic", eraLabel: "ロマン派", years: "1844–1908", link: "composers/rimsky_korsakov.html" },
     { name: "ヨハン・シュトラウス2世", nameEn: "Johann Strauss II", kana: "しゅとらうす", era: "romantic", eraLabel: "ロマン派", years: "1825–1899", link: "composers/j_strauss2.html" }
 
@@ -67,7 +68,8 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "ピッコロ協奏曲 ハ長調 RV443", composer: "アントニオ・ヴィヴァルディ", kana: "ぴっころきょうそうきょく", era: "baroque", eraLabel: "バロック", link: "works/vivaldi_piccolo_rv443_page.html", genres: ["concerto", "ensemble"], aliases: ["RV443", "ヴィヴァルディ ピッコロ"] },
     { title: "皇帝円舞曲 Op.437", composer: "ヨハン・シュトラウス2世", kana: "こうていえんぶきょく", era: "romantic", eraLabel: "ロマン派", link: "works/strauss_emperor_waltz_page.html", genres: ["orchestra", "ensemble"], aliases: ["Kaiser-Walzer", "シュトラウス 皇帝円舞曲", "ザ・ステップ"] },
     { title: "小フーガ ト短調 BWV578", composer: "ヨハン・ゼバスティアン・バッハ", kana: "しょうふーが", era: "baroque", eraLabel: "バロック", link: "works/bach_little_fugue_page.html", genres: ["ensemble"], aliases: ["Little Fugue", "BWV578", "バッハ 小フーガ", "ザ・ステップ"] },
-    { title: "交響組曲《シェヘラザード》Op.35", composer: "ニコライ・リムスキー＝コルサコフ", kana: "しぇへらざーど", era: "romantic", eraLabel: "ロマン派", link: "works/rimsky_scheherazade_page.html", genres: ["orchestra", "ensemble"], aliases: ["Scheherazade", "シェエラザード", "リムスキー シェヘラザード", "ザ・ステップ"] }
+    { title: "交響組曲《シェヘラザード》Op.35", composer: "ニコライ・リムスキー＝コルサコフ", kana: "しぇへらざーど", era: "romantic", eraLabel: "ロマン派", link: "works/rimsky_scheherazade_page.html", genres: ["orchestra", "ensemble"], aliases: ["Scheherazade", "シェエラザード", "リムスキー シェヘラザード", "ザ・ステップ"] },
+    { title: "4本のフルートのための組曲《フルーツ・パフェ》", composer: "伊藤康英", kana: "ふるーつぱふぇ", era: "contemporary", eraLabel: "現代", link: "works/ito_fruits_parfait_page.html", genres: ["ensemble"], aliases: ["フルーツパフェ", "Flutes parfait", "伊藤康英 フルーツ・パフェ"] }
   ],
   genres: [
     { id: "piano", label: "フルートとピアノ", description: "ピアノ伴奏で演奏する定番レパートリー" },
