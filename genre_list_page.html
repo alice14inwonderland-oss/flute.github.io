@@ -23,6 +23,11 @@
   </script>
   <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=20261216u">
+<style>
+.genre-main .controls{display:flex;flex-wrap:wrap;gap:12px;max-width:900px;margin:24px auto;padding:20px}
+.genre-main .controls select,.genre-main .controls input{padding:12px 14px;font-size:16px;flex:1 1 160px;box-sizing:border-box}
+.genre-main .controls input{flex:2 1 220px}
+</style>
 </head>
 <body class="theme-cute">
 
@@ -58,16 +63,17 @@ const genreSearch = document.getElementById("genreSearch");
 const eraFilter = document.getElementById("eraFilter");
 const genreFilter = document.getElementById("genreFilter");
 const formFilter = document.getElementById("formFilter");
-const genreIds = ["concerto", "sonata", "solo-etude", "method"];
+const genreIds = ["concerto", "sonata"];
 const formIds = ["piano", "duo", "ensemble", "orchestra"];
 data.eras.forEach(e => eraFilter.add(new Option(e.label, e.id)));
 data.genres.filter(g => genreIds.includes(g.id)).forEach(g => genreFilter.add(new Option(g.label, g.id)));
+genreFilter.add(new Option("練習曲（エチュード）・教本", "etude-method"));
 data.genres.filter(g => formIds.includes(g.id)).forEach(g => formFilter.add(new Option(g.label, g.id)));
 function renderWorks() {
   const keyword = genreSearch.value.trim().toLowerCase();
   const filtered = data.works.filter(w =>
     (eraFilter.value === "all" || w.era === eraFilter.value) &&
-    (genreFilter.value === "all" || (w.genres || []).includes(genreFilter.value)) &&
+    (genreFilter.value === "all" || (genreFilter.value === "etude-method" ? ((w.genres || []).includes("solo-etude") || (w.genres || []).includes("method")) : (w.genres || []).includes(genreFilter.value))) &&
     (formFilter.value === "all" || (w.genres || []).includes(formFilter.value)) &&
     (!keyword || w.title.toLowerCase().includes(keyword) || w.composer.toLowerCase().includes(keyword) || (w.kana || "").includes(keyword) || (w.aliases || []).some(a => a.toLowerCase().includes(keyword)))
   );
@@ -86,6 +92,7 @@ const [hashType, ...hashIdParts] = hash.split("-");
 const hashId = hashIdParts.join("-");
 if (hashType === "era" && hashId) eraFilter.value = hashId;
 if (hashType === "genre" && genreIds.includes(hashId)) genreFilter.value = hashId;
+if (hashType === "genre" && (hashId === "solo-etude" || hashId === "method")) genreFilter.value = "etude-method";
 if (hashType === "genre" && formIds.includes(hashId)) formFilter.value = hashId;
 renderWorks();
 </script>
