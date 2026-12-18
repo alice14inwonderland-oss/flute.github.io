@@ -72,7 +72,9 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "交響組曲《シェヘラザード》Op.35", composer: "ニコライ・リムスキー＝コルサコフ", kana: "しぇへらざーど", era: "romantic", eraLabel: "ロマン派", link: "works/rimsky_scheherazade_page.html", genres: ["orchestra", "ensemble"], aliases: ["Scheherazade", "シェエラザード", "リムスキー シェヘラザード", "ザ・ステップ"] },
     { title: "4本のフルートのための組曲《フルーツ・パフェ》", composer: "伊藤康英", kana: "ふるーつぱふぇ", era: "contemporary", eraLabel: "現代", link: "works/ito_fruits_parfait_page.html", genres: ["ensemble"], aliases: ["フルーツパフェ", "Flutes parfait", "伊藤康英 フルーツ・パフェ"] },
     { title: "アンダンテ ハ長調 K.315", composer: "ヴォルフガング・アマデウス・モーツァルト", kana: "あんだんて", era: "classical", eraLabel: "古典派", link: "works/mozart_andante_k315_page.html", genres: ["concerto", "ensemble"], aliases: ["モーツァルト アンダンテ", "Mozart K.315", "ザ・ステップ"] },
-    { title: "歌劇《カヴァレリア・ルスティカーナ》より間奏曲", composer: "ピエトロ・マスカーニ", kana: "かゔぁれりあ るすてぃかーな かんそうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/mascagni_intermezzo_page.html", genres: ["orchestra", "ensemble"], aliases: ["間奏曲", "マスカーニ 間奏曲", "Cavalleria rusticana", "ザ・ステップ"] }
+    { title: "歌劇《カヴァレリア・ルスティカーナ》より間奏曲", composer: "ピエトロ・マスカーニ", kana: "かゔぁれりあ るすてぃかーな かんそうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/mascagni_intermezzo_page.html", genres: ["orchestra", "ensemble"], aliases: ["間奏曲", "マスカーニ 間奏曲", "Cavalleria rusticana", "ザ・ステップ"] },
+    { title: "フルートとハープのための協奏曲 ハ長調 K.299", composer: "ヴォルフガング・アマデウス・モーツァルト", kana: "ふるーととはーぷのためのきょうそうきょく", era: "classical", eraLabel: "古典派", link: "works/mozart_flute_harp_k299_page.html", genres: ["concerto"], aliases: ["モーツァルト ハープ", "Mozart K.299"] },
+    { title: "フルート四重奏曲第1番 ニ長調 K.285", composer: "ヴォルフガング・アマデウス・モーツァルト", kana: "ふるーとしじゅうそうきょく", era: "classical", eraLabel: "古典派", link: "works/mozart_quartet_k285_page.html", genres: ["ensemble"], aliases: ["モーツァルト 四重奏", "Mozart K.285"] },
   ],
   genres: [
     { id: "piano", label: "フルートとピアノ", description: "ピアノ伴奏で演奏する定番レパートリー" },
