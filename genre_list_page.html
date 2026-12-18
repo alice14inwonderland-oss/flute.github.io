@@ -29,21 +29,16 @@
 <header>
   <h1>ジャンルから探す</h1>
   <p>時代・編成でフルート作品をチェック</p>
-  <p class="genre-hint">♪ カードを押すと、下に作品一覧が表示されます ↓</p>
+  <p class="genre-hint">♪ ボックスで絞り込むと、下に作品一覧が表示されます ↓</p>
 </header>
 
 <main class="genre-main">
-  <div class="controls"><input type="text" id="genreSearch" placeholder="曲名・作曲家名で検索..."></div>
-  <section aria-label="時代から探す">
-    <h2 class="genre-heading">時代から探す</h2>
-    <div class="genre-grid" id="eraGrid"></div>
-  </section>
-
-  <section aria-label="編成・ジャンルから探す">
-    <h2 class="genre-heading">編成・ジャンルから探す</h2>
-    <div class="genre-grid" id="genreGrid"></div>
-  </section>
-
+  <div class="controls">
+    <select id="eraFilter" aria-label="時代から探す"><option value="all">すべての時代</option></select>
+    <select id="genreFilter" aria-label="ジャンルから探す"><option value="all">すべてのジャンル</option></select>
+    <select id="formFilter" aria-label="編成から探す"><option value="all">すべての編成</option></select>
+    <input type="text" id="genreSearch" placeholder="曲名・作曲家名で検索...">
+  </div>
   <section aria-label="作品一覧" id="resultSection">
     <h2 class="genre-heading" id="resultTitle">すべての作品</h2>
     <div class="list genre-list" id="workList"></div>
@@ -57,77 +52,41 @@
 <script>
 // ジャンル・時代・曲データは site-data.js で一元管理しています
 const data = window.FLUTE_LIBRARY_DATA;
-const eraGrid = document.getElementById("eraGrid");
-const genreGrid = document.getElementById("genreGrid");
 const workList = document.getElementById("workList");
 const resultTitle = document.getElementById("resultTitle");
 const genreSearch = document.getElementById("genreSearch");
-let selected = { type: "all", id: "all", label: "すべての作品" };
-
-function countFor(type, id) {
-  return data.works.filter(w => type === "era" ? w.era === id : (w.genres || []).includes(id)).length;
-}
-
-function renderCards() {
-  const allCard = `
-    <button type="button" class="genre-card-item ${selected.type === "all" ? "is-selected" : ""}" data-type="all" data-id="all" data-label="すべての作品">
-      <strong>すべての作品</strong>
-      <span class="list-meta">${data.works.length}曲</span>
-    </button>`;
-  eraGrid.innerHTML = allCard + data.eras.map(era => `
-    <button type="button" class="genre-card-item ${selected.type === "era" && selected.id === era.id ? "is-selected" : ""}" data-type="era" data-id="${era.id}" data-label="${era.label}の作品">
-      <strong>${era.label}</strong>
-      <span class="genre-description">${era.description}</span>
-      <span class="list-meta">${countFor("era", era.id)}曲</span>
-    </button>`).join("");
-  genreGrid.innerHTML = data.genres.map(genre => `
-    <button type="button" class="genre-card-item ${selected.type === "genre" && selected.id === genre.id ? "is-selected" : ""}" data-type="genre" data-id="${genre.id}" data-label="${genre.label}">
-      <strong>${genre.label}</strong>
-      <span class="genre-description">${genre.description}</span>
-      <span class="list-meta">${countFor("genre", genre.id)}曲</span>
-    </button>`).join("");
-  document.querySelectorAll(".genre-card-item").forEach(card => {
-    card.addEventListener("click", () => {
-      selected = { type: card.dataset.type, id: card.dataset.id, label: card.dataset.label };
-      history.replaceState(null, "", selected.type === "all" ? location.pathname : "#" + selected.type + "-" + selected.id);
-      renderCards();
-      renderWorks();
-      const resultSection = document.getElementById("resultSection");
-      resultSection.scrollIntoView({ behavior: "smooth", block: "start" });
-      resultSection.classList.remove("is-flash");
-      void resultSection.offsetWidth;
-      resultSection.classList.add("is-flash");
-    });
-  });
-}
-
+const eraFilter = document.getElementById("eraFilter");
+const genreFilter = document.getElementById("genreFilter");
+const formFilter = document.getElementById("formFilter");
+const genreIds = ["concerto", "sonata", "solo-etude", "method"];
+const formIds = ["piano", "duo", "ensemble", "orchestra"];
+data.eras.forEach(e => eraFilter.add(new Option(e.label, e.id)));
+data.genres.filter(g => genreIds.includes(g.id)).forEach(g => genreFilter.add(new Option(g.label, g.id)));
+data.genres.filter(g => formIds.includes(g.id)).forEach(g => formFilter.add(new Option(g.label, g.id)));
 function renderWorks() {
   const keyword = genreSearch.value.trim().toLowerCase();
   const filtered = data.works.filter(w =>
-    (selected.type === "all" ||
-    (selected.type === "era" ? w.era === selected.id : (w.genres || []).includes(selected.id))) &&
+    (eraFilter.value === "all" || w.era === eraFilter.value) &&
+    (genreFilter.value === "all" || (w.genres || []).includes(genreFilter.value)) &&
+    (formFilter.value === "all" || (w.genres || []).includes(formFilter.value)) &&
     (!keyword || w.title.toLowerCase().includes(keyword) || w.composer.toLowerCase().includes(keyword) || (w.kana || "").includes(keyword) || (w.aliases || []).some(a => a.toLowerCase().includes(keyword)))
   );
-  resultTitle.textContent = selected.label + "（" + filtered.length + "曲）";
+  resultTitle.textContent = "作品一覧（" + filtered.length + "曲）";
   workList.innerHTML = filtered.length ? filtered.map(work => `
     <div class="song-item" onclick="location.href='${work.link}'">
       <strong>${work.title}</strong>
       <span class="list-meta">${work.composer} ／ ${work.eraLabel}</span>
     </div>`).join("") : '<p class="list-empty">該当する曲がありません。</p>';
 }
-
+[eraFilter, genreFilter, formFilter].forEach(el => el.addEventListener("change", renderWorks));
+genreSearch.addEventListener("input", renderWorks);
 // URLの #era-baroque / #genre-piano などから初期表示を決める
 const hash = location.hash.replace("#", "");
 const [hashType, ...hashIdParts] = hash.split("-");
 const hashId = hashIdParts.join("-");
-if ((hashType === "era" || hashType === "genre") && hashId) {
-  const found = (hashType === "era" ? data.eras : data.genres).find(item => item.id === hashId);
-  if (found) {
-    selected = { type: hashType, id: found.id, label: hashType === "era" ? found.label + "の作品" : found.label };
-  }
-}
-genreSearch.addEventListener("input", renderWorks);
-renderCards();
+if (hashType === "era" && hashId) eraFilter.value = hashId;
+if (hashType === "genre" && genreIds.includes(hashId)) genreFilter.value = hashId;
+if (hashType === "genre" && formIds.includes(hashId)) formFilter.value = hashId;
 renderWorks();
 </script>
 
