@@ -69,12 +69,13 @@ data.eras.forEach(e => eraFilter.add(new Option(e.label, e.id)));
 data.genres.filter(g => genreIds.includes(g.id)).forEach(g => genreFilter.add(new Option(g.label, g.id)));
 genreFilter.add(new Option("練習曲（エチュード）・教本", "etude-method"));
 data.genres.filter(g => formIds.includes(g.id)).forEach(g => formFilter.add(new Option(g.label, g.id)));
+formFilter.add(new Option("フルート二重奏とピアノ", "duo-piano"));
 function renderWorks() {
   const keyword = genreSearch.value.trim().toLowerCase();
   const filtered = data.works.filter(w =>
     (eraFilter.value === "all" || w.era === eraFilter.value) &&
     (genreFilter.value === "all" || (genreFilter.value === "etude-method" ? ((w.genres || []).includes("solo-etude") || (w.genres || []).includes("method")) : (w.genres || []).includes(genreFilter.value))) &&
-    (formFilter.value === "all" || (w.genres || []).includes(formFilter.value)) &&
+    (formFilter.value === "all" || (formFilter.value === "duo-piano" ? ((w.genres || []).includes("duo") && (w.genres || []).includes("piano")) : (w.genres || []).includes(formFilter.value))) &&
     (!keyword || w.title.toLowerCase().includes(keyword) || w.composer.toLowerCase().includes(keyword) || (w.kana || "").includes(keyword) || (w.aliases || []).some(a => a.toLowerCase().includes(keyword)))
   );
   resultTitle.textContent = "作品一覧（" + filtered.length + "曲）";
