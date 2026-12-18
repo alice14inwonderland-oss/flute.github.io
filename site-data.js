@@ -27,7 +27,9 @@ window.FLUTE_LIBRARY_DATA = {
     { name: "ガブリエル・フォーレ", nameEn: "Gabriel Fauré", kana: "ふぉーれ", era: "impressionist", eraLabel: "近代", years: "1845–1924", link: "composers/faure.html" },
     { name: "トレバー・ワイ", nameEn: "Trevor Wye", kana: "とればーわい", era: "modern", eraLabel: "20世紀", years: "1935–", link: "composers/trevor_wye.html" },
     { name: "グスタフ・ホルスト", nameEn: "Gustav Holst", kana: "ほるすと", era: "modern", eraLabel: "20世紀", years: "1874–1934", link: "composers/holst.html" },
-    { name: "ピョートル・チャイコフスキー", nameEn: "Pyotr Ilyich Tchaikovsky", kana: "ちゃいこふすきー", era: "romantic", eraLabel: "ロマン派", years: "1840–1893", link: "composers/tchaikovsky.html" }
+    { name: "ピョートル・チャイコフスキー", nameEn: "Pyotr Ilyich Tchaikovsky", kana: "ちゃいこふすきー", era: "romantic", eraLabel: "ロマン派", years: "1840–1893", link: "composers/tchaikovsky.html" },
+    { name: "ニコライ・リムスキー＝コルサコフ", nameEn: "Nikolai Rimsky-Korsakov", kana: "りむすきーこるさこふ", era: "romantic", eraLabel: "ロマン派", years: "1844–1908", link: "composers/rimsky_korsakov.html" },
+    { name: "ヨハン・シュトラウス2世", nameEn: "Johann Strauss II", kana: "しゅとらうす", era: "romantic", eraLabel: "ロマン派", years: "1825–1899", link: "composers/j_strauss2.html" }
 
   ],
   works: [
@@ -62,7 +64,10 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "ソノリテについて", composer: "マルセル・モイーズ", kana: "そのりてについて", era: "modern", eraLabel: "20世紀", link: "works/moyse_sonorite_page.html", genres: ["method"], aliases: ["De la Sonorité", "モイーズ ソノリテ"] },
     { title: "フルート奏法（Practice Books）", composer: "トレバー・ワイ", kana: "ふるーとそうほう", era: "modern", eraLabel: "20世紀", link: "works/trevor_wye_practice_page.html", genres: ["method"], aliases: ["トレバー・ワイ フルート奏法"] },
     { title: "組曲《惑星》より「木星」", composer: "グスタフ・ホルスト", kana: "わくせい もくせい", era: "modern", eraLabel: "20世紀", link: "works/holst_jupiter_page.html", genres: ["orchestra", "ensemble"], aliases: ["木星", "ジュピター", "Jupiter", "ホルスト 惑星"] },
-    { title: "ピッコロ協奏曲 ハ長調 RV443", composer: "アントニオ・ヴィヴァルディ", kana: "ぴっころきょうそうきょく", era: "baroque", eraLabel: "バロック", link: "works/vivaldi_piccolo_rv443_page.html", genres: ["concerto", "ensemble"], aliases: ["RV443", "ヴィヴァルディ ピッコロ"] }
+    { title: "ピッコロ協奏曲 ハ長調 RV443", composer: "アントニオ・ヴィヴァルディ", kana: "ぴっころきょうそうきょく", era: "baroque", eraLabel: "バロック", link: "works/vivaldi_piccolo_rv443_page.html", genres: ["concerto", "ensemble"], aliases: ["RV443", "ヴィヴァルディ ピッコロ"] },
+    { title: "皇帝円舞曲 Op.437", composer: "ヨハン・シュトラウス2世", kana: "こうていえんぶきょく", era: "romantic", eraLabel: "ロマン派", link: "works/strauss_emperor_waltz_page.html", genres: ["orchestra", "ensemble"], aliases: ["Kaiser-Walzer", "シュトラウス 皇帝円舞曲", "ザ・ステップ"] },
+    { title: "小フーガ ト短調 BWV578", composer: "ヨハン・ゼバスティアン・バッハ", kana: "しょうふーが", era: "baroque", eraLabel: "バロック", link: "works/bach_little_fugue_page.html", genres: ["ensemble"], aliases: ["Little Fugue", "BWV578", "バッハ 小フーガ", "ザ・ステップ"] },
+    { title: "交響組曲《シェヘラザード》Op.35", composer: "ニコライ・リムスキー＝コルサコフ", kana: "しぇへらざーど", era: "romantic", eraLabel: "ロマン派", link: "works/rimsky_scheherazade_page.html", genres: ["orchestra", "ensemble"], aliases: ["Scheherazade", "シェエラザード", "リムスキー シェヘラザード", "ザ・ステップ"] }
   ],
   genres: [
     { id: "piano", label: "フルートとピアノ", description: "ピアノ伴奏で演奏する定番レパートリー" },
