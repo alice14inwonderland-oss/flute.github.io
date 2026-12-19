@@ -31,6 +31,8 @@ window.FLUTE_LIBRARY_DATA = {
     { name: "伊藤康英", nameEn: "Yasuhide Ito", kana: "いとうやすひで", era: "contemporary", eraLabel: "現代", years: "1960–", link: "composers/ito_yasuhide.html" },
     { name: "ニコライ・リムスキー＝コルサコフ", nameEn: "Nikolai Rimsky-Korsakov", kana: "りむすきーこるさこふ", era: "romantic", eraLabel: "ロマン派", years: "1844–1908", link: "composers/rimsky_korsakov.html" },
     { name: "ヨハン・シュトラウス2世", nameEn: "Johann Strauss II", kana: "しゅとらうす", era: "romantic", eraLabel: "ロマン派", years: "1825–1899", link: "composers/j_strauss2.html" },
+    { name: "フランシス・プーランク", nameEn: "Francis Poulenc", kana: "ぷーらんく", era: "modern", eraLabel: "20世紀", years: "1899–1963", link: "composers/poulenc.html" },
+    { name: "セルゲイ・プロコフィエフ", nameEn: "Sergei Prokofiev", kana: "ぷろこふぃえふ", era: "modern", eraLabel: "20世紀", years: "1891–1953", link: "composers/prokofiev.html" },
     { name: "ピエトロ・マスカーニ", nameEn: "Pietro Mascagni", kana: "ますかーに", era: "romantic", eraLabel: "ロマン派", years: "1863–1945", link: "composers/mascagni.html" }
 
   ],
@@ -77,6 +79,8 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "フルート四重奏曲第1番 ニ長調 K.285", composer: "ヴォルフガング・アマデウス・モーツァルト", kana: "ふるーとしじゅうそうきょく", era: "classical", eraLabel: "古典派", link: "works/mozart_quartet_k285_page.html", genres: ["ensemble"], aliases: ["モーツァルト 四重奏", "Mozart K.285"] },
     { title: "喜歌劇《こうもり》序曲", composer: "ヨハン・シュトラウス2世", kana: "こうもりじょきょく", era: "romantic", eraLabel: "ロマン派", link: "works/strauss_fledermaus_overture_page.html", genres: ["orchestra", "ensemble"], aliases: ["Die Fledermaus", "こうもり", "シュトラウス こうもり", "ザ・ステップ"] },
     { title: "3声のシンフォニア 第2番 ハ短調 BWV788", composer: "ヨハン・ゼバスティアン・バッハ", kana: "さんせいのしんふぉにあ", era: "baroque", eraLabel: "バロック", link: "works/bach_sinfonia2_bwv788_page.html", genres: ["ensemble"], aliases: ["Sinfonia BWV788", "BWV788", "バッハ シンフォニア", "ザ・ステップ"] },
+    { title: "フルート・ソナタ FP164", composer: "フランシス・プーランク", kana: "ふるーとそなた ぷーらんく", era: "modern", eraLabel: "20世紀", link: "works/poulenc_sonata_fp164_page.html", genres: ["sonata", "piano"], aliases: ["プーランク ソナタ", "Poulenc Sonata FP164", "パユ"] },
+    { title: "フルート・ソナタ ニ長調 Op.94", composer: "セルゲイ・プロコフィエフ", kana: "ふるーとそなた ぷろこふぃえふ", era: "modern", eraLabel: "20世紀", link: "works/prokofiev_sonata_op94_page.html", genres: ["sonata", "piano"], aliases: ["プロコフィエフ ソナタ", "Prokofiev Sonata Op.94", "パユ"] },
   ],
   genres: [
     { id: "piano", label: "フルートとピアノ", description: "ピアノ伴奏で演奏する定番レパートリー" },
