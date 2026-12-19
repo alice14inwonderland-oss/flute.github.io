@@ -2069,3 +2069,11 @@ body:not(.home-page) img { filter: saturate(0.94) brightness(0.99); }
 
 /* トップカード画像を中央に */
 .home-page .composer-card-image { display: block; margin-left: auto; margin-right: auto; }
+
+/* トップ4カードの間隔をそろえる */
+.home-page .search-section { gap: 16px; }
+.home-page .search-section .card { margin: 0; transform: none; }
+@media (max-width: 640px) {
+  .home-page .search-section { gap: 16px; }
+  .home-page .composer-card-image { height: 110px; object-fit: contain; }
+}
