@@ -75,6 +75,8 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "歌劇《カヴァレリア・ルスティカーナ》より間奏曲", composer: "ピエトロ・マスカーニ", kana: "かゔぁれりあ るすてぃかーな かんそうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/mascagni_intermezzo_page.html", genres: ["orchestra", "ensemble"], aliases: ["間奏曲", "マスカーニ 間奏曲", "Cavalleria rusticana", "ザ・ステップ"] },
     { title: "フルートとハープのための協奏曲 ハ長調 K.299", composer: "ヴォルフガング・アマデウス・モーツァルト", kana: "ふるーととはーぷのためのきょうそうきょく", era: "classical", eraLabel: "古典派", link: "works/mozart_flute_harp_k299_page.html", genres: ["concerto"], aliases: ["モーツァルト ハープ", "Mozart K.299"] },
     { title: "フルート四重奏曲第1番 ニ長調 K.285", composer: "ヴォルフガング・アマデウス・モーツァルト", kana: "ふるーとしじゅうそうきょく", era: "classical", eraLabel: "古典派", link: "works/mozart_quartet_k285_page.html", genres: ["ensemble"], aliases: ["モーツァルト 四重奏", "Mozart K.285"] },
+    { title: "喜歌劇《こうもり》序曲", composer: "ヨハン・シュトラウス2世", kana: "こうもりじょきょく", era: "romantic", eraLabel: "ロマン派", link: "works/strauss_fledermaus_overture_page.html", genres: ["orchestra", "ensemble"], aliases: ["Die Fledermaus", "こうもり", "シュトラウス こうもり", "ザ・ステップ"] },
+    { title: "3声のシンフォニア 第2番 ハ短調 BWV788", composer: "ヨハン・ゼバスティアン・バッハ", kana: "さんせいのしんふぉにあ", era: "baroque", eraLabel: "バロック", link: "works/bach_sinfonia2_bwv788_page.html", genres: ["ensemble"], aliases: ["Sinfonia BWV788", "BWV788", "バッハ シンフォニア", "ザ・ステップ"] },
   ],
   genres: [
     { id: "piano", label: "フルートとピアノ", description: "ピアノ伴奏で演奏する定番レパートリー" },
