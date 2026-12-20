@@ -35,6 +35,7 @@ window.FLUTE_LIBRARY_DATA = {
     { name: "セルゲイ・プロコフィエフ", nameEn: "Sergei Prokofiev", kana: "ぷろこふぃえふ", era: "modern", eraLabel: "20世紀", years: "1891–1953", link: "composers/prokofiev.html" },
     { name: "ピエトロ・マスカーニ", nameEn: "Pietro Mascagni", kana: "ますかーに", era: "romantic", eraLabel: "ロマン派", years: "1863–1945", link: "composers/mascagni.html" },
     { name: "ジョゼフ＝アンリ・アルテス", nameEn: "Joseph-Henri Altès", kana: "あるてす", era: "romantic", eraLabel: "ロマン派", years: "1826–1895", link: "composers/altes.html" },
+    { name: "アンドレ・ジョリヴェ", nameEn: "André Jolivet", kana: "じょりゔぇ", era: "modern", eraLabel: "20世紀", years: "1905–1974", link: "composers/jolivet.html" }
 
   ],
   works: [
@@ -83,6 +84,8 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "フルート・ソナタ FP164", composer: "フランシス・プーランク", kana: "ふるーとそなた ぷーらんく", era: "modern", eraLabel: "20世紀", link: "works/poulenc_sonata_fp164_page.html", genres: ["sonata", "piano"], aliases: ["プーランク ソナタ", "Poulenc Sonata FP164", "パユ"] },
     { title: "フルート・ソナタ ニ長調 Op.94", composer: "セルゲイ・プロコフィエフ", kana: "ふるーとそなた ぷろこふぃえふ", era: "modern", eraLabel: "20世紀", link: "works/prokofiev_sonata_op94_page.html", genres: ["sonata", "piano"], aliases: ["プロコフィエフ ソナタ", "Prokofiev Sonata Op.94", "パユ"] },
     { title: "アルテ フルート教則本", composer: "ジョゼフ＝アンリ・アルテス", kana: "あるて ふるーときょうそくほん", era: "romantic", eraLabel: "ロマン派", link: "works/altes_method_page.html", genres: ["method"], aliases: ["アルテ", "Altès", "Altes method", "JFC"] },
+    { title: "幻想曲 Op.79", composer: "ガブリエル・フォーレ", kana: "げんそうきょく ふぉーれ", era: "impressionist", eraLabel: "近代", link: "works/faure_fantaisie_op79_page.html", genres: ["piano"], aliases: ["フォーレ 幻想曲", "Fantaisie Op.79", "Faure Fantaisie", "パユ"] },
+    { title: "リノスの歌", composer: "アンドレ・ジョリヴェ", kana: "りのすのうた", era: "modern", eraLabel: "20世紀", link: "works/jolivet_chant_de_linos_page.html", genres: ["piano"], aliases: ["ジョリヴェ リノスの歌", "Chant de Linos", "Jolivet", "パユ"] },
   ],
   genres: [
     { id: "piano", label: "フルートとピアノ", description: "ピアノ伴奏で演奏する定番レパートリー" },
