@@ -97,7 +97,8 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "クロウタドリ（黒つぐみ）", composer: "オリヴィエ・メシアン", kana: "くろうたどり くろつぐみ めしあん", era: "modern", eraLabel: "20世紀", link: "works/messiaen_merle_noir_page.html", genres: ["piano"], aliases: ["メシアン クロウタドリ", "メシアン 黒つぐみ", "Le Merle noir", "Messiaen", "パユ"] },
     { title: "ヴァイオリン・ソナタ イ長調（フルート編曲版）", composer: "セザール・フランク", kana: "ゔぁいおりんそなた いちょうちょう ふらんく", era: "romantic", eraLabel: "ロマン派", link: "works/franck_sonata_a_major_page.html", genres: ["sonata", "piano"], aliases: ["フランク ヴァイオリンソナタ", "フランク ソナタ イ長調", "Franck Sonata A major", "FWV 8", "パユ"] },
     { title: "カルメン幻想曲（ファンタジー）", composer: "フランソワ・ボルヌ", kana: "かるめんげんそうきょく ぼるぬ", era: "romantic", eraLabel: "ロマン派", link: "works/borne_carmen_fantaisie_page.html", genres: ["piano"], aliases: ["ボルヌ カルメン幻想曲", "Fantaisie brillante sur Carmen", "Borne Carmen", "上野星矢"] },
-    { title: "コンチェルティーノ Op.107", composer: "セシル・シャミナード", kana: "こんちぇるてぃーの しゃみなーど", era: "romantic", eraLabel: "ロマン派", link: "works/chaminade_concertino_op107_page.html", genres: ["piano"], aliases: ["シャミナード コンチェルティーノ", "Chaminade Concertino Op.107", "上野星矢"] }
+    { title: "コンチェルティーノ Op.107", composer: "セシル・シャミナード", kana: "こんちぇるてぃーの しゃみなーど", era: "romantic", eraLabel: "ロマン派", link: "works/chaminade_concertino_op107_page.html", genres: ["piano"], aliases: ["シャミナード コンチェルティーノ", "Chaminade Concertino Op.107", "上野星矢"] },
+    { title: "星のセレナーデ Op.142", composer: "セシル・シャミナード", kana: "ほしのせれなーで しゃみなーど", era: "romantic", eraLabel: "ロマン派", link: "works/chaminade_serenade_op142_page.html", genres: ["piano"], aliases: ["シャミナード 星のセレナーデ", "星のセレナード", "Sérénade aux Étoiles", "Serenade aux Etoiles Op.142", "Chaminade Serenade"] }
   ],
   genres: [
     { id: "piano", label: "フルートとピアノ", description: "ピアノ伴奏で演奏する定番レパートリー" },
