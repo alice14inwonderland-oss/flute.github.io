@@ -41,7 +41,7 @@ window.FLUTE_LIBRARY_DATA = {
     { name: "オリヴィエ・メシアン", nameEn: "Olivier Messiaen", kana: "めしあん", era: "modern", eraLabel: "20世紀", years: "1908–1992", link: "composers/messiaen.html" },
     { name: "セザール・フランク", nameEn: "César Franck", kana: "ふらんく", era: "romantic", eraLabel: "ロマン派", years: "1822–1890", link: "composers/franck.html" },
     { name: "フランソワ・ボルヌ", nameEn: "François Borne", kana: "ぼるぬ", era: "romantic", eraLabel: "ロマン派", years: "1840–1920", link: "composers/borne.html" },
-    { name: "セシル・シャミナード", nameEn: "Cécile Chaminade", kana: "しゃみなーど", era: "romantic", eraLabel: "ロマン派", years: "1857–1944", link: "composers/chaminade.html" }
+    { name: "セシル・シャミナード", nameEn: "Cécile Chaminade", kana: "しゃみなーど", era: "romantic", eraLabel: "ロマン派", years: "1857–1944", link: "composers/chaminade.html" },
 
   ],
   works: [
@@ -53,6 +53,7 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "ハンガリー小二重奏曲 Op.36", composer: "フランツ・ドップラー", kana: "はんがりーしょうにじゅうそうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/doppler_duettino_hongrois36_page.html", genres: ["duo", "piano"], aliases: ["Duettino hongrois Op.36"] },
     { title: "ハンガリー田園幻想曲（ファンタジー）Op.26", composer: "フランツ・ドップラー", kana: "はんがりーでんえんげんそうきょく", era: "romantic", eraLabel: "ロマン派", link: "works/doppler_hungarian_fantasy_page.html", genres: ["piano"], aliases: ["Hungarian Pastoral Fantasy", "Fantaisie pastorale hongroise"] },
     { title: "バラード Op.288", composer: "カール・ライネッケ", kana: "ばらーど", era: "romantic", eraLabel: "ロマン派", link: "works/Reinecke_balad288_page.html", genres: ["piano"], aliases: ["Reinecke Ballade Op.288", "ライネッケ バラード"] },
+    { title: "フルート・ソナタ「水の精（ウンディーネ）」Op.167", composer: "カール・ライネッケ", kana: "ふるーとそなた みずのせい うんでぃーね らいねっけ", era: "romantic", eraLabel: "ロマン派", link: "works/reinecke_undine_op167_page.html", genres: ["sonata", "piano"], aliases: ["ウンディーネ", "水の精", "ライネッケ ウンディーネ", "Sonata Undine Op.167", "Reinecke Undine"] },
     { title: "朝〜《ペール・ギュント》組曲より", composer: "エドヴァルド・グリーグ", kana: "あさ", era: "romantic", eraLabel: "ロマン派", link: "works/grieg_morning_page.html", genres: ["orchestra"], aliases: ["グリーグ 朝", "Morning Mood", "Peer Gynt"] },
     { title: "フルート教則本", composer: "マルセル・モイーズ", kana: "ふるーときょうそくほん", era: "modern", eraLabel: "20世紀", link: "works/enseignement_complet_de_la_flute_page.html", genres: ["method"], aliases: ["モイーズ 教本", "Moyse Enseignement", "Enseignement Complet de la Flûte"] },
     { title: "ジュエリーズ", composer: "八木澤 教司", kana: "じゅえりーず", era: "contemporary", eraLabel: "現代", link: "works/yagisawa_jewelry.html", genres: ["ensemble"], aliases: ["Jewelries", "八木澤 ジュエリーズ"] },
@@ -98,7 +99,7 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "ヴァイオリン・ソナタ イ長調（フルート編曲版）", composer: "セザール・フランク", kana: "ゔぁいおりんそなた いちょうちょう ふらんく", era: "romantic", eraLabel: "ロマン派", link: "works/franck_sonata_a_major_page.html", genres: ["sonata", "piano"], aliases: ["フランク ヴァイオリンソナタ", "フランク ソナタ イ長調", "Franck Sonata A major", "FWV 8", "パユ"] },
     { title: "カルメン幻想曲（ファンタジー）", composer: "フランソワ・ボルヌ", kana: "かるめんげんそうきょく ぼるぬ", era: "romantic", eraLabel: "ロマン派", link: "works/borne_carmen_fantaisie_page.html", genres: ["piano"], aliases: ["ボルヌ カルメン幻想曲", "Fantaisie brillante sur Carmen", "Borne Carmen", "上野星矢"] },
     { title: "コンチェルティーノ Op.107", composer: "セシル・シャミナード", kana: "こんちぇるてぃーの しゃみなーど", era: "romantic", eraLabel: "ロマン派", link: "works/chaminade_concertino_op107_page.html", genres: ["piano"], aliases: ["シャミナード コンチェルティーノ", "Chaminade Concertino Op.107", "上野星矢"] },
-    { title: "星のセレナーデ Op.142", composer: "セシル・シャミナード", kana: "ほしのせれなーで しゃみなーど", era: "romantic", eraLabel: "ロマン派", link: "works/chaminade_serenade_op142_page.html", genres: ["piano"], aliases: ["シャミナード 星のセレナーデ", "星のセレナード", "Sérénade aux Étoiles", "Serenade aux Etoiles Op.142", "Chaminade Serenade"] }
+    { title: "星のセレナーデ Op.142", composer: "セシル・シャミナード", kana: "ほしのせれなーで しゃみなーど", era: "romantic", eraLabel: "ロマン派", link: "works/chaminade_serenade_op142_page.html", genres: ["piano"], aliases: ["シャミナード 星のセレナーデ", "星のセレナード", "Sérénade aux Étoiles", "Serenade aux Etoiles Op.142", "Chaminade Serenade"] },
   ],
   genres: [
     { id: "piano", label: "フルートとピアノ", description: "ピアノ伴奏で演奏する定番レパートリー" },
