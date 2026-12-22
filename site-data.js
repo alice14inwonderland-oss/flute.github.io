@@ -37,7 +37,9 @@ window.FLUTE_LIBRARY_DATA = {
     { name: "ジョゼフ＝アンリ・アルテス", nameEn: "Joseph-Henri Altès", kana: "あるてす", era: "romantic", eraLabel: "ロマン派", years: "1826–1895", link: "composers/altes.html" },
     { name: "アンドレ・ジョリヴェ", nameEn: "André Jolivet", kana: "じょりゔぇ", era: "modern", eraLabel: "20世紀", years: "1905–1974", link: "composers/jolivet.html" },
     { name: "カール・ニールセン", nameEn: "Carl Nielsen", kana: "にーるせん", era: "modern", eraLabel: "20世紀", years: "1865–1931", link: "composers/nielsen.html" },
-    { name: "アンリ・デュティユー", nameEn: "Henri Dutilleux", kana: "でゅてぃゆー", era: "modern", eraLabel: "20世紀", years: "1916–2013", link: "composers/dutilleux.html" }
+    { name: "アンリ・デュティユー", nameEn: "Henri Dutilleux", kana: "でゅてぃゆー", era: "modern", eraLabel: "20世紀", years: "1916–2013", link: "composers/dutilleux.html" },
+    { name: "オリヴィエ・メシアン", nameEn: "Olivier Messiaen", kana: "めしあん", era: "modern", eraLabel: "20世紀", years: "1908–1992", link: "composers/messiaen.html" },
+    { name: "セザール・フランク", nameEn: "César Franck", kana: "ふらんく", era: "romantic", eraLabel: "ロマン派", years: "1822–1890", link: "composers/franck.html" }
 
   ],
   works: [
@@ -89,7 +91,9 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "幻想曲 Op.79", composer: "ガブリエル・フォーレ", kana: "げんそうきょく ふぉーれ", era: "impressionist", eraLabel: "近代", link: "works/faure_fantaisie_op79_page.html", genres: ["piano"], aliases: ["フォーレ 幻想曲", "Fantaisie Op.79", "Faure Fantaisie", "パユ"] },
     { title: "リノスの歌", composer: "アンドレ・ジョリヴェ", kana: "りのすのうた", era: "modern", eraLabel: "20世紀", link: "works/jolivet_chant_de_linos_page.html", genres: ["piano"], aliases: ["ジョリヴェ リノスの歌", "Chant de Linos", "Jolivet", "パユ"] },
     { title: "フルート協奏曲 FS 119", composer: "カール・ニールセン", kana: "ふるーときょうそうきょく にーるせん", era: "modern", eraLabel: "20世紀", link: "works/nielsen_flute_concerto_page.html", genres: ["concerto"], aliases: ["ニールセン フルート協奏曲", "Nielsen Flute Concerto", "FS 119", "パユ"] },
-    { title: "ソナチネ", composer: "アンリ・デュティユー", kana: "そなちね でゅてぃゆー", era: "modern", eraLabel: "20世紀", link: "works/dutilleux_sonatine_page.html", genres: ["piano"], aliases: ["デュティユー ソナチネ", "Dutilleux Sonatine", "Sonatine", "パユ"] }
+    { title: "ソナチネ", composer: "アンリ・デュティユー", kana: "そなちね でゅてぃゆー", era: "modern", eraLabel: "20世紀", link: "works/dutilleux_sonatine_page.html", genres: ["piano"], aliases: ["デュティユー ソナチネ", "Dutilleux Sonatine", "Sonatine", "パユ"] },
+    { title: "クロウタドリ（黒つぐみ）", composer: "オリヴィエ・メシアン", kana: "くろうたどり くろつぐみ めしあん", era: "modern", eraLabel: "20世紀", link: "works/messiaen_merle_noir_page.html", genres: ["piano"], aliases: ["メシアン クロウタドリ", "メシアン 黒つぐみ", "Le Merle noir", "Messiaen", "パユ"] },
+    { title: "ヴァイオリン・ソナタ イ長調（フルート編曲版）", composer: "セザール・フランク", kana: "ゔぁいおりんそなた いちょうちょう ふらんく", era: "romantic", eraLabel: "ロマン派", link: "works/franck_sonata_a_major_page.html", genres: ["sonata", "piano"], aliases: ["フランク ヴァイオリンソナタ", "フランク ソナタ イ長調", "Franck Sonata A major", "FWV 8", "パユ"] }
   ],
   genres: [
     { id: "piano", label: "フルートとピアノ", description: "ピアノ伴奏で演奏する定番レパートリー" },
