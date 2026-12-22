@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>音楽表現 | Flute Library</title>
+  <meta name="description" content="楽譜に書かれた演奏表現（速度・表情の指示）を、日本語訳とあわせて検索できます。">
+  <link rel="canonical" href="https://alice14inwonderland-oss.github.io/flute.github.io/expressions.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Flute Library">
+  <meta property="og:title" content="楽譜に書かれた演奏表現（速度・表情の指示）を、日本語訳とあわせて検索できます。">
+  <meta property="og:description" content="楽譜に書かれた演奏表現（速度・表情の指示）を、日本語訳とあわせて検索できます。">
+  <meta property="og:url" content="https://alice14inwonderland-oss.github.io/flute.github.io/expressions.html">
+  <meta property="og:image" content="https://alice14inwonderland-oss.github.io/flute.github.io/Flute.png">
+  <meta name="twitter:card" content="summary">
+  <style>
+    body {
+      font-family: "Segoe UI", "Hiragino Sans", "Helvetica Neue", sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #f5f1eb 0%, #ede8e0 100%);
+      color: #3a3a3a;
+      line-height: 1.8;
+    }
+
+    header {
+      background: linear-gradient(135deg, #4a5568 0%, #5a6b7f 100%);
+      padding: 50px 20px;
+      text-align: center;
+      border-bottom: 3px solid #c9a876;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: "♪";
+      position: absolute;
+      top: 10px;
+      left: 20px;
+      font-size: 3rem;
+      color: #c9a876;
+      opacity: 0.3;
+    }
+
+    header::after {
+      content: "♪";
+      position: absolute;
+      bottom: 10px;
+      right: 20px;
+      font-size: 3rem;
+      color: #c9a876;
+      opacity: 0.3;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      margin: 0;
+      color: #f5f1eb;
+      letter-spacing: 2px;
+      font-weight: 300;
+    }
+
+    header p {
+      margin-top: 10px;
+      color: #c9a876;
+      font-size: 1rem;
+      font-style: italic;
+      letter-spacing: 1px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      font-size: 1.7rem;
+      margin-top: 45px;
+      margin-bottom: 20px;
+      border-left: 5px solid #c9a876;
+      padding-left: 15px;
+      color: #4a5568;
+      font-weight: 500;
+    }
+
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      background: #c9a876;
+      border-radius: 50%;
+      margin-right: 12px;
+      vertical-align: middle;
+    }
+
+    h3 {
+      font-size: 1.3rem;
+      margin-top: 28px;
+      margin-bottom: 12px;
+      color: #5a6b7f;
+      font-weight: 500;
+      border-bottom: 1px dotted #d9cec0;
+      padding-bottom: 8px;
+    }
+
+    .spice-box {
+      background: linear-gradient(135deg, #f9f6f1 0%, #f1ebe3 100%);
+      border-left: 4px solid #c9a876;
+      border-right: 1px solid #e8ddd0;
+      border-top: 1px solid #e8ddd0;
+      border-bottom: 1px solid #e8ddd0;
+      padding: 20px 22px;
+      margin: 25px 0;
+      border-radius: 6px;
+      box-shadow: inset 0 1px 3px rgba(201, 168, 118, 0.1);
+    }
+
+    .spice-box p {
+      margin: 10px 0;
+      line-height: 1.7;
+    }
+
+    .spice-box strong {
+      color: #4a5568;
+    }
+
+    ul {
+      margin: 15px 0;
+      padding-left: 25px;
+    }
+
+    ul li {
+      margin-bottom: 12px;
+      line-height: 1.7;
+      color: #3a3a3a;
+    }
+
+    a {
+      color: #5a6b7f;
+      text-decoration: none;
+      border-bottom: 2px solid #c9a876;
+      transition: all 0.3s ease;
+    }
+
+    a:hover {
+      color: #c9a876;
+      border-bottom: 2px solid #5a6b7f;
+    }
+
+    .highlight-box {
+      background: linear-gradient(135deg, #fef9f0 0%, #fff5e6 100%);
+      border-left: 5px solid #e74c3c;
+      padding: 20px;
+      margin: 25px 0;
+      border-radius: 8px;
+    }
+
+    .back-link {
+      text-align: center;
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid #e8ddd0;
+    }
+
+    .back-link a {
+      display: inline-block;
+      background: #5a6b7f;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+      border: none;
+    }
+
+    .back-link a:hover {
+      background: #4a5568;
+      border: none;
+    }
+
+    .affiliate-wrap { max-width:900px; margin: 40px auto; padding: 0 20px; }
+  </style>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SJJBPGTQ02"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-SJJBPGTQ02');
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261216u">
+</head>
+<body class="theme-cute">
+  <header><h1>音楽表現</h1><p>楽譜に書かれた演奏表現を日本語で</p></header>
+  <div class="container">
+<p>楽譜に出てくる速度や表情の指示を集めました。検索窓で絞り込みできます。</p>
+<p><input type="search" id="expressionSearch" placeholder="音楽表現を検索（例：dolcissimo）" aria-label="音楽表現を検索" style="width:100%;padding:12px 16px;border-radius:999px;border:2px solid #f3c6d3;font-size:1rem;box-sizing:border-box;"></p>
+<p id="expressionNoResult" style="display:none;">見つかりませんでした。別の言葉で試してみてください♪</p>
+<script>
+document.getElementById('expressionSearch').addEventListener('input',function(){
+  var q=this.value.trim().toLowerCase(); var shown=0;
+  document.querySelectorAll('h2[id^="expr-"]').forEach(function(h){
+    var body=h.nextElementSibling;
+    var hit=!q||(h.textContent+' '+(body?body.textContent:'')).toLowerCase().includes(q);
+    h.style.display=hit?'':'none'; if(body)body.style.display=hit?'':'none'; if(hit)shown++;
+  });
+  document.getElementById('expressionNoResult').style.display=shown?'none':'';
+  var toc=document.querySelector('.dictionary-toc'); if(toc)toc.style.display=q?'none':'';
+});
+</script>
+<nav class="dictionary-toc" aria-label="目次"><h2 class="dictionary-toc-title">目次</h2><ol><li><a href="#expr-0">Andantino quasi allegretto</a></li><li><a href="#expr-1">dolcissimo</a></li><li><a href="#expr-2">Pochissimo più mosso</a></li><li><a href="#expr-3">simile</a></li><li><a href="#expr-4">Recit.（Recitativo）</a></li><li><a href="#expr-5">Lento</a></li><li><a href="#expr-6">CADENZA</a></li><li><a href="#expr-7">Tempo I</a></li><li><a href="#expr-8">Allargando assai</a></li><li><a href="#expr-9">a tempo</a></li><li><a href="#expr-10">Pochissimo più animato</a></li><li><a href="#expr-11">poco rit.</a></li><li><a href="#expr-12">rit. molto</a></li></ol></nav>
+<h2 id="expr-0">Andantino quasi allegretto（アンダンティーノ・クアジ・アレグレット）</h2><p>アンダンティーノより少し速く、ほぼアレグレット（やや速く軽やかに）。シェヘラザード第3楽章の冒頭の速度表示です。</p><h2 id="expr-1">dolcissimo（ドルチッシモ）</h2><p>とても甘く、やさしく。シェヘラザード第3楽章で、主題をやわらかく歌う場面に書かれています。</p><h2 id="expr-2">Pochissimo più mosso（ポキッシモ・ピウ・モッソ）</h2><p>ほんの少し速く（動きを少し増して）。シェヘラザード第3楽章の中盤に現れます。</p><h2 id="expr-3">simile（シミレ）</h2><p>同様に（前の奏法を続けて）。シェヘラザード第3楽章で、同じ吹き方を続ける指示です。</p><h2 id="expr-4">Recit.（Recitativo）（レチタティーヴォ）</h2><p>レチタティーヴォ風に（語るように）。シェヘラザード第3楽章のカデンツァの前に現れます。</p><h2 id="expr-5">Lento（レント）</h2><p>遅く。シェヘラザード第3楽章で、ゆったりと進む場面の表示です。</p><h2 id="expr-6">CADENZA（カデンツァ）</h2><p>カデンツァ（独奏の華やかな部分）。シェヘラザード第3楽章ではフルートの見せ場です。</p><h2 id="expr-7">Tempo I（テンポ・プリモ）</h2><p>最初のテンポに戻って。シェヘラザード第3楽章で、カデンツァのあとに書かれています。</p><h2 id="expr-8">Allargando assai（アラルガンド・アッサイ）</h2><p>かなり幅広く、テンポを緩めて。シェヘラザード第3楽章の盛り上がりの場面に現れます。</p><h2 id="expr-9">a tempo（ア・テンポ）</h2><p>元のテンポに戻って。シェヘラザード第3楽章で、緩めたあとに書かれています。</p><h2 id="expr-10">Pochissimo più animato（ポキッシモ・ピウ・アニマート）</h2><p>ほんの少し生き生きと（少し速く元気に）。シェヘラザード第3楽章の後半に現れます。</p><h2 id="expr-11">poco rit.（ポコ・リタルダンド）</h2><p>少しテンポを緩めて。シェヘラザード第3楽章の終盤に書かれています。</p><h2 id="expr-12">rit. molto（リタルダンド・モルト）</h2><p>かなりテンポを緩めて。シェヘラザード第3楽章の終わり近くに現れます。</p><div class="motivation-box"><p class="motivation-title">♪ 練習したくなるポイント</p><p>表現の意味が分かると、楽譜の指示が「どう吹いてほしいか」の言葉に聞こえてきます。</p><p class="motivation-step"><strong>今日の小さな一歩（5分）：</strong>dolcissimo（とても甘く）を意識して、好きな旋律をやさしく吹いてみましょう。</p></div>
+</div>
+<footer style="text-align: center; padding: 20px; color: #999; font-size: 0.85rem; margin-top: 40px;"><p>&copy; 2025-2026 Flute Library</p></footer>
+<nav class="dictionary-nav" aria-label="関連ページ"><a href="composers/composer_list_page.html">作曲家一覧</a><a href="works/song_list_page.html">曲一覧</a><a href="genre_list_page.html">ジャンルから探す</a><a href="glossary.html">音楽用語・豆知識</a><a href="index.html">トップ</a></nav>
+</body></html>

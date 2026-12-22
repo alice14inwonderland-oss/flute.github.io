@@ -2077,3 +2077,18 @@ body:not(.home-page) img { filter: saturate(0.94) brightness(0.99); }
   .home-page .search-section { gap: 16px; }
   .home-page .composer-card-image { height: 110px; object-fit: contain; }
 }
+
+/* トップ5枚目カード：音楽表現 */
+.home-page .card-expression { background: rgba(253, 243, 227, 0.94); cursor: pointer; }
+.home-page .card-expression h3 { color: #a86a2c; }
+.home-page .expression-card-art {
+  display: flex; align-items: center; justify-content: center;
+  height: 210px; border-radius: 18px; margin-left: auto; margin-right: auto;
+  background: linear-gradient(135deg, #fdeeda 0%, #fbe3ec 55%, #e6f2e9 100%);
+  color: #b45a78; font-family: 'Quicksand', 'M PLUS Rounded 1c', sans-serif;
+  font-size: 1.5rem; font-weight: 700; font-style: italic; letter-spacing: 1px;
+  text-align: center; line-height: 1.5; padding: 10px; box-sizing: border-box;
+}
+@media (max-width: 640px) {
+  .home-page .expression-card-art { height: 110px; font-size: 1.15rem; }
+}
