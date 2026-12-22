@@ -39,7 +39,9 @@ window.FLUTE_LIBRARY_DATA = {
     { name: "カール・ニールセン", nameEn: "Carl Nielsen", kana: "にーるせん", era: "modern", eraLabel: "20世紀", years: "1865–1931", link: "composers/nielsen.html" },
     { name: "アンリ・デュティユー", nameEn: "Henri Dutilleux", kana: "でゅてぃゆー", era: "modern", eraLabel: "20世紀", years: "1916–2013", link: "composers/dutilleux.html" },
     { name: "オリヴィエ・メシアン", nameEn: "Olivier Messiaen", kana: "めしあん", era: "modern", eraLabel: "20世紀", years: "1908–1992", link: "composers/messiaen.html" },
-    { name: "セザール・フランク", nameEn: "César Franck", kana: "ふらんく", era: "romantic", eraLabel: "ロマン派", years: "1822–1890", link: "composers/franck.html" }
+    { name: "セザール・フランク", nameEn: "César Franck", kana: "ふらんく", era: "romantic", eraLabel: "ロマン派", years: "1822–1890", link: "composers/franck.html" },
+    { name: "フランソワ・ボルヌ", nameEn: "François Borne", kana: "ぼるぬ", era: "romantic", eraLabel: "ロマン派", years: "1840–1920", link: "composers/borne.html" },
+    { name: "セシル・シャミナード", nameEn: "Cécile Chaminade", kana: "しゃみなーど", era: "romantic", eraLabel: "ロマン派", years: "1857–1944", link: "composers/chaminade.html" }
 
   ],
   works: [
@@ -93,7 +95,9 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "フルート協奏曲 FS 119", composer: "カール・ニールセン", kana: "ふるーときょうそうきょく にーるせん", era: "modern", eraLabel: "20世紀", link: "works/nielsen_flute_concerto_page.html", genres: ["concerto"], aliases: ["ニールセン フルート協奏曲", "Nielsen Flute Concerto", "FS 119", "パユ"] },
     { title: "ソナチネ", composer: "アンリ・デュティユー", kana: "そなちね でゅてぃゆー", era: "modern", eraLabel: "20世紀", link: "works/dutilleux_sonatine_page.html", genres: ["piano"], aliases: ["デュティユー ソナチネ", "Dutilleux Sonatine", "Sonatine", "パユ"] },
     { title: "クロウタドリ（黒つぐみ）", composer: "オリヴィエ・メシアン", kana: "くろうたどり くろつぐみ めしあん", era: "modern", eraLabel: "20世紀", link: "works/messiaen_merle_noir_page.html", genres: ["piano"], aliases: ["メシアン クロウタドリ", "メシアン 黒つぐみ", "Le Merle noir", "Messiaen", "パユ"] },
-    { title: "ヴァイオリン・ソナタ イ長調（フルート編曲版）", composer: "セザール・フランク", kana: "ゔぁいおりんそなた いちょうちょう ふらんく", era: "romantic", eraLabel: "ロマン派", link: "works/franck_sonata_a_major_page.html", genres: ["sonata", "piano"], aliases: ["フランク ヴァイオリンソナタ", "フランク ソナタ イ長調", "Franck Sonata A major", "FWV 8", "パユ"] }
+    { title: "ヴァイオリン・ソナタ イ長調（フルート編曲版）", composer: "セザール・フランク", kana: "ゔぁいおりんそなた いちょうちょう ふらんく", era: "romantic", eraLabel: "ロマン派", link: "works/franck_sonata_a_major_page.html", genres: ["sonata", "piano"], aliases: ["フランク ヴァイオリンソナタ", "フランク ソナタ イ長調", "Franck Sonata A major", "FWV 8", "パユ"] },
+    { title: "カルメン幻想曲", composer: "フランソワ・ボルヌ", kana: "かるめんげんそうきょく ぼるぬ", era: "romantic", eraLabel: "ロマン派", link: "works/borne_carmen_fantaisie_page.html", genres: ["piano"], aliases: ["ボルヌ カルメン幻想曲", "Fantaisie brillante sur Carmen", "Borne Carmen", "上野星矢"] },
+    { title: "コンチェルティーノ Op.107", composer: "セシル・シャミナード", kana: "こんちぇるてぃーの しゃみなーど", era: "romantic", eraLabel: "ロマン派", link: "works/chaminade_concertino_op107_page.html", genres: ["piano"], aliases: ["シャミナード コンチェルティーノ", "Chaminade Concertino Op.107", "上野星矢"] }
   ],
   genres: [
     { id: "piano", label: "フルートとピアノ", description: "ピアノ伴奏で演奏する定番レパートリー" },
