@@ -26,7 +26,8 @@
 <style>
 .genre-main .controls{display:flex;flex-wrap:wrap;gap:12px;max-width:900px;margin:24px auto;padding:20px}
 .genre-main .controls select,.genre-main .controls input{padding:12px 14px;font-size:16px;flex:1 1 160px;box-sizing:border-box}
-.genre-main .controls input{flex:2 1 220px}
+.genre-main .controls>*{min-width:0;width:100%}
+@media(max-width:640px){.genre-main .controls{flex-direction:column}.genre-main .controls select,.genre-main .controls input{flex:none;width:100%}}
 </style>
 </head>
 <body class="theme-cute">
@@ -53,7 +54,7 @@
 <!-- dictionary-nav -->
 <nav class="dictionary-nav" aria-label="関連ページ"><a href="composers/composer_list_page.html">作曲家一覧</a><a href="works/song_list_page.html">曲一覧</a><a href="genre_list_page.html">ジャンルから探す</a><a href="index.html">トップ</a></nav>
 
-<script src="site-data.js?v=20261222f"></script>
+<script src="site-data.js?v=20261222g"></script>
 <script>
 // ジャンル・時代・曲データは site-data.js で一元管理しています
 const data = window.FLUTE_LIBRARY_DATA;
