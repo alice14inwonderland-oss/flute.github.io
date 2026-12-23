@@ -42,8 +42,10 @@ window.FLUTE_LIBRARY_DATA = {
     { name: "セザール・フランク", nameEn: "César Franck", kana: "ふらんく", era: "romantic", eraLabel: "ロマン派", years: "1822–1890", link: "composers/franck.html" },
     { name: "フランソワ・ボルヌ", nameEn: "François Borne", kana: "ぼるぬ", era: "romantic", eraLabel: "ロマン派", years: "1840–1920", link: "composers/borne.html" },
     { name: "セシル・シャミナード", nameEn: "Cécile Chaminade", kana: "しゃみなーど", era: "romantic", eraLabel: "ロマン派", years: "1857–1944", link: "composers/chaminade.html" },
+    { name: "吉松隆", nameEn: "Takashi Yoshimatsu", kana: "よしまつたかし", era: "contemporary", eraLabel: "現代", years: "1953–", link: "composers/yoshimatsu.html" },
+    { name: "ゲイリー・ショッカー", nameEn: "Gary Schocker", kana: "しょっかー", era: "contemporary", eraLabel: "現代", years: "1959–", link: "composers/schocker.html" },
     { name: "カール・シュターミッツ", nameEn: "Carl Philipp Stamitz", kana: "しゅたーみっつ", era: "classical", eraLabel: "古典派", years: "1745–1801", link: "composers/stamitz.html" },
-    { name: "ヨハン・ヨアヒム・クヴァンツ", nameEn: "Johann Joachim Quantz", kana: "くゔぁんつ", era: "classical", eraLabel: "古典派", years: "1697–1773", link: "composers/quantz.html" }
+    { name: "ヨハン・ヨアヒム・クヴァンツ", nameEn: "Johann Joachim Quantz", kana: "くゔぁんつ", era: "classical", eraLabel: "古典派", years: "1697–1773", link: "composers/quantz.html" },
 
   ],
   works: [
@@ -103,8 +105,10 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "カルメン幻想曲（ファンタジー）", composer: "フランソワ・ボルヌ", kana: "かるめんげんそうきょく ぼるぬ", era: "romantic", eraLabel: "ロマン派", link: "works/borne_carmen_fantaisie_page.html", genres: ["piano"], aliases: ["ボルヌ カルメン幻想曲", "Fantaisie brillante sur Carmen", "Borne Carmen", "上野星矢"] },
     { title: "コンチェルティーノ Op.107", composer: "セシル・シャミナード", kana: "こんちぇるてぃーの しゃみなーど", era: "romantic", eraLabel: "ロマン派", link: "works/chaminade_concertino_op107_page.html", genres: ["piano"], aliases: ["シャミナード コンチェルティーノ", "Chaminade Concertino Op.107", "上野星矢"] },
     { title: "星のセレナーデ Op.142", composer: "セシル・シャミナード", kana: "ほしのせれなーで しゃみなーど", era: "romantic", eraLabel: "ロマン派", link: "works/chaminade_serenade_op142_page.html", genres: ["piano"], aliases: ["シャミナード 星のセレナーデ", "星のセレナード", "Sérénade aux Étoiles", "Serenade aux Etoiles Op.142", "Chaminade Serenade"] },
+    { title: "デジタルバード組曲 Op.15", composer: "吉松隆", kana: "でじたるばーどくみきょく よしまつ", era: "contemporary", eraLabel: "現代", link: "works/yoshimatsu_digital_bird_page.html", genres: ["piano"], aliases: ["吉松隆 デジタルバード組曲", "Digital Bird Suite", "Yoshimatsu Op.15", "上野星矢"] },
+    { title: "後悔と決断", composer: "ゲイリー・ショッカー", kana: "こうかいとけつだん しょっかー", era: "contemporary", eraLabel: "現代", link: "works/schocker_regrets_resolutions_page.html", genres: ["piano"], aliases: ["ショッカー 後悔と決断", "後悔と決心", "Regrets and Resolutions", "Gary Schocker", "上野星矢"] },
     { title: "フルート協奏曲 ト長調 Op.29", composer: "カール・シュターミッツ", kana: "ふるーときょうそうきょく しゅたーみっつ", era: "classical", eraLabel: "古典派", link: "works/stamitz_flute_concerto_op29_page.html", genres: ["concerto", "orchestra"], aliases: ["シュターミッツ 協奏曲", "Stamitz Op.29", "Stamitz flute concerto"] },
-    { title: "フルート協奏曲 ト長調 QV5:174", composer: "ヨハン・ヨアヒム・クヴァンツ", kana: "ふるーときょうそうきょく くゔぁんつ", era: "classical", eraLabel: "古典派", link: "works/quantz_flute_concerto_qv5174_page.html", genres: ["concerto", "orchestra"], aliases: ["クヴァンツ 協奏曲", "Quantz QV5:174", "Quantz flute concerto"] }
+    { title: "フルート協奏曲 ト長調 QV5:174", composer: "ヨハン・ヨアヒム・クヴァンツ", kana: "ふるーときょうそうきょく くゔぁんつ", era: "classical", eraLabel: "古典派", link: "works/quantz_flute_concerto_qv5174_page.html", genres: ["concerto", "orchestra"], aliases: ["クヴァンツ 協奏曲", "Quantz QV5:174", "Quantz flute concerto"] },
 
   ],
   genres: [
