@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://alice14inwonderland-oss.github.io/flute.github.io/sitemap.xml
+Sitemap: https://flutelibrary.github.io/flute.com/sitemap.xml
