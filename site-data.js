@@ -46,6 +46,8 @@ window.FLUTE_LIBRARY_DATA = {
     { name: "ゲイリー・ショッカー", nameEn: "Gary Schocker", kana: "しょっかー", era: "contemporary", eraLabel: "現代", years: "1959–", link: "composers/schocker.html" },
     { name: "カール・シュターミッツ", nameEn: "Carl Philipp Stamitz", kana: "しゅたーみっつ", era: "classical", eraLabel: "古典派", years: "1745–1801", link: "composers/stamitz.html" },
     { name: "ヨハン・ヨアヒム・クヴァンツ", nameEn: "Johann Joachim Quantz", kana: "くゔぁんつ", era: "classical", eraLabel: "古典派", years: "1697–1773", link: "composers/quantz.html" },
+    { name: "フランソワ・デヴィエンヌ", nameEn: "François Devienne", kana: "でゔぃえんぬ どゔぃえんぬ", era: "classical", eraLabel: "古典派", years: "1759–1803", link: "composers/devienne.html" },
+    { name: "フランツ・イグナーツ・ダンツィ", nameEn: "Franz Ignaz Danzi", kana: "だんつぃ", era: "classical", eraLabel: "古典派", years: "1763–1826", link: "composers/danzi.html" },
     { name: "ジュリオ・カッチーニ", nameEn: "Giulio Caccini", kana: "かっちーに", era: "baroque", eraLabel: "バロック", years: "1551–1618", link: "composers/caccini.html" }
 
   ],
@@ -110,6 +112,8 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "後悔と決断", composer: "ゲイリー・ショッカー", kana: "こうかいとけつだん しょっかー", era: "contemporary", eraLabel: "現代", link: "works/schocker_regrets_resolutions_page.html", genres: ["piano"], aliases: ["ショッカー 後悔と決断", "後悔と決心", "Regrets and Resolutions", "Gary Schocker", "上野星矢"] },
     { title: "フルート協奏曲 ト長調 Op.29", composer: "カール・シュターミッツ", kana: "ふるーときょうそうきょく しゅたーみっつ", era: "classical", eraLabel: "古典派", link: "works/stamitz_flute_concerto_op29_page.html", genres: ["concerto", "orchestra"], aliases: ["シュターミッツ 協奏曲", "Stamitz Op.29", "Stamitz flute concerto"] },
     { title: "フルート協奏曲 ト長調 QV5:174", composer: "ヨハン・ヨアヒム・クヴァンツ", kana: "ふるーときょうそうきょく くゔぁんつ", era: "classical", eraLabel: "古典派", link: "works/quantz_flute_concerto_qv5174_page.html", genres: ["concerto", "orchestra"], aliases: ["クヴァンツ 協奏曲", "Quantz QV5:174", "Quantz flute concerto"] },
+    { title: "フルート協奏曲第7番 ホ短調", composer: "フランソワ・デヴィエンヌ", kana: "ふるーときょうそうきょく でゔぃえんぬ どゔぃえんぬ", era: "classical", eraLabel: "古典派", link: "works/devienne_flute_concerto_no7_page.html", genres: ["concerto", "orchestra"], aliases: ["デヴィエンヌ 協奏曲", "ドヴィエンヌ", "Devienne flute concerto No.7", "パユ"] },
+    { title: "フルート協奏曲第2番 ニ短調 Op.31", composer: "フランツ・イグナーツ・ダンツィ", kana: "ふるーときょうそうきょく だんつぃ", era: "classical", eraLabel: "古典派", link: "works/danzi_flute_concerto_op31_page.html", genres: ["concerto", "orchestra"], aliases: ["ダンツィ 協奏曲", "Danzi Op.31", "Danzi flute concerto"] },
     { title: "組曲《ドリー》Op.56", composer: "ガブリエル・フォーレ", kana: "どりー ふぉーれ", era: "impressionist", eraLabel: "近代", link: "works/faure_dolly_op56_page.html", genres: ["piano"], aliases: ["ドリー", "ドリー組曲", "Dolly Op.56", "Faure Dolly", "フォーレ ドリー", "子守歌", "上野星矢"] },
     { title: "アヴェ・マリア", composer: "ジュリオ・カッチーニ", kana: "あゔぇまりあ かっちーに", era: "baroque", eraLabel: "バロック", link: "works/caccini_ave_maria_page.html", genres: ["piano"], aliases: ["カッチーニ アヴェ・マリア", "Ave Maria", "Caccini Ave Maria", "ヴァヴィロフ", "上野星矢"] }
 
