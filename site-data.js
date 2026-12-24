@@ -119,7 +119,8 @@ window.FLUTE_LIBRARY_DATA = {
     { title: "組曲《ドリー》Op.56", composer: "ガブリエル・フォーレ", kana: "どりー ふぉーれ", era: "impressionist", eraLabel: "近代", link: "works/faure_dolly_op56_page.html", genres: ["piano"], aliases: ["ドリー", "ドリー組曲", "Dolly Op.56", "Faure Dolly", "フォーレ ドリー", "子守歌", "上野星矢"] },
     { title: "アヴェ・マリア", composer: "ジュリオ・カッチーニ", kana: "あゔぇまりあ かっちーに", era: "baroque", eraLabel: "バロック", link: "works/caccini_ave_maria_page.html", genres: ["piano"], aliases: ["カッチーニ アヴェ・マリア", "Ave Maria", "Caccini Ave Maria", "ヴァヴィロフ", "上野星矢"] },
     { title: "ロマンス Op.37", composer: "カミーユ・サン＝サーンス", kana: "ろまんす さんさーんす", era: "impressionist", eraLabel: "近代", link: "works/saint_saens_romance_op37_page.html", genres: ["piano", "orchestra"], aliases: ["サン＝サーンス ロマンス", "Romance Op.37", "Saint-Saens Romance"] },
-    { title: "カンタービレとプレスト", composer: "ジョルジュ・エネスコ", kana: "かんたーびれとぷれすと えねすこ", era: "impressionist", eraLabel: "近代", link: "works/enesco_cantabile_presto_page.html", genres: ["piano"], aliases: ["エネスコ カンタービレ", "Cantabile et Presto", "Enesco Cantabile"] }
+    { title: "カンタービレとプレスト", composer: "ジョルジュ・エネスコ", kana: "かんたーびれとぷれすと えねすこ", era: "impressionist", eraLabel: "近代", link: "works/enesco_cantabile_presto_page.html", genres: ["piano"], aliases: ["エネスコ カンタービレ", "Cantabile et Presto", "Enesco Cantabile"] },
+    { title: "フルート協奏曲 ニ長調 Op.283", composer: "カール・ライネッケ", kana: "ふるーときょうそうきょく にちょうちょう らいねっけ", era: "romantic", eraLabel: "ロマン派", link: "works/reinecke_flute_concerto_op283_page.html", genres: ["concerto", "orchestra"], aliases: ["ライネッケ フルート協奏曲", "ライネッケ 協奏曲 Op.283", "Reinecke Flute Concerto Op.283", "Reinecke Op.283"] }
 
   ],
   genres: [
