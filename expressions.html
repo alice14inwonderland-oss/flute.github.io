@@ -200,14 +200,15 @@
   <header><h1>音楽表現</h1><p>楽譜に書かれた演奏表現を日本語で</p></header>
   <div class="container">
 <p>楽譜にそのまま書かれている速度や表情の指示を集めました。検索窓で絞り込みできます。曲の形式や仕組みの言葉（ソナタ、協奏曲、フーガなど）は、<a href="glossary.html">音楽用語・豆知識</a>で検索できます♪</p>
-<p><input type="search" id="expressionSearch" placeholder="音楽表現を検索（例：dolcissimo）" aria-label="音楽表現を検索" style="width:100%;padding:12px 16px;border-radius:999px;border:2px solid #f3c6d3;font-size:1rem;box-sizing:border-box;"></p>
+<p><input type="search" id="expressionSearch" placeholder="音楽表現を検索（例：ドルチッシモ／甘く／dolcissimo）" aria-label="音楽表現を検索" style="width:100%;padding:12px 16px;border-radius:999px;border:2px solid #f3c6d3;font-size:1rem;box-sizing:border-box;"></p>
 <p id="expressionNoResult" style="display:none;">見つかりませんでした。別の言葉で試してみてください♪</p>
 <script>
 document.getElementById('expressionSearch').addEventListener('input',function(){
-  var q=this.value.trim().toLowerCase(); var shown=0;
+  function norm(t){return t.toLowerCase().replace(/[ァ-ヶ]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-0x60);});}
+  var q=norm(this.value.trim()); var shown=0;
   document.querySelectorAll('h2[id^="expr-"]').forEach(function(h){
     var body=h.nextElementSibling;
-    var hit=!q||(h.textContent+' '+(body?body.textContent:'')).toLowerCase().includes(q);
+    var hit=!q||norm(h.textContent+' '+(body?body.textContent:'')).includes(q);
     h.style.display=hit?'':'none'; if(body)body.style.display=hit?'':'none'; if(hit)shown++;
   });
   document.getElementById('expressionNoResult').style.display=shown?'none':'';
