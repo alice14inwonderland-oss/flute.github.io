@@ -239,6 +239,25 @@ function showSuggestions(value) {
 
 
 
+<!-- today-song -->
+<section id="today-song" style="background:linear-gradient(135deg,#fff7e8,#fdeef2);border:2px dashed #e8b7c3;border-radius:24px;padding:22px;margin:18px auto;max-width:720px;box-shadow:0 8px 24px rgba(190,140,150,.15)" aria-label="今日の一曲">
+<span style="display:inline-block;background:#fff;border:1px solid #e8b7c3;color:#b45f78;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700">♪ 今日の一曲</span>
+<h2 id="today-title" style="margin:12px 0 4px;font-size:24px"></h2>
+<p id="today-meta" style="margin:0 0 8px;color:#8a6d75"></p>
+<p id="today-step" style="line-height:1.8;margin:0 0 14px"></p>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><a id="today-link" style="text-decoration:none;border-radius:999px;padding:10px 18px;font-weight:700;background:#d98aa5;color:#fff" href="#">この曲のページへ</a><button id="today-next" type="button" style="border:1px solid #e8b7c3;border-radius:999px;padding:10px 18px;font-weight:700;background:#fff;color:#b45f78;cursor:pointer">別の曲にする ♪</button></div>
+</section>
+<script>
+(function(){var works=(window.FLUTE_LIBRARY_DATA||{}).works||[];if(!works.length)return;
+var d=new Date();var seed=d.getFullYear()*372+(d.getMonth()+1)*31+d.getDate();var i=seed%works.length;
+function show(){var w=works[i];document.getElementById('today-title').textContent=w.title;
+document.getElementById('today-meta').textContent=(w.composer||'')+(w.eraLabel?' ／ '+w.eraLabel:'');
+document.getElementById('today-step').textContent=w.step||'今日の小さな一歩（5分）を、曲ページで見てみましょう。';
+document.getElementById('today-link').href=w.link+'#motivation';}
+document.getElementById('today-next').addEventListener('click',function(){i=(i+1+Math.floor(Math.random()*(works.length-1)))%works.length;show();});
+show();})();
+</script>
+<!-- /today-song -->
 <!-- seasonal-christmas-card -->
 <section style="background:linear-gradient(135deg,#fff7e8,#fdeef2);border:2px dashed #e8b7c3;border-radius:24px;padding:22px;margin:18px auto;max-width:720px;box-shadow:0 8px 24px rgba(190,140,150,.15)" aria-label="季節限定のお知らせ"><span style="display:inline-block;background:#fff;border:1px solid #e8b7c3;color:#b45f78;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700">🎄 季節限定</span><h2 style="margin:12px 0 8px;font-size:24px">クリスマス・イブは《くるみ割り人形》を♪</h2>
 <p style="line-height:1.8;margin:0 0 14px">フルートが主役になる「葦笛の踊り」の聴きどころを、曲ページで紹介しています。新国立劇場バレエ団の公演は、<strong>12月31日20:00まで無料配信中</strong>です。</p>
