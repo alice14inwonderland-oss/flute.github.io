@@ -2101,3 +2101,9 @@ body:not(.home-page) .genre-list { padding: 30px; border-radius: 10px; }
 body:not(.home-page) .genre-list .song-item { padding: 16px 18px; margin-bottom: 2px; cursor: pointer; }
 body:not(.home-page) .genre-list .song-item strong { display: block; font-size: 1.05rem; margin-bottom: 4px; }
 body:not(.home-page) .genre-list .song-item span { font-size: 0.9rem; }
+
+/* 基本情報：PC3列・スマホ2列 */
+body:not(.home-page) .dictionary-info dl { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 640px) {
+    body:not(.home-page) .dictionary-info dl { grid-template-columns: repeat(2, 1fr); }
+}
