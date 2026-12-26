@@ -2098,3 +2098,6 @@ body:not(.home-page) .genre-list { padding: 30px; border-radius: 10px; }
 @media (max-width: 640px) {
     body:not(.home-page) .genre-main .list { margin: 24px 0 34px; padding: 24px 18px; border-radius: 24px; }
 }
+body:not(.home-page) .genre-list .song-item { padding: 16px 18px; margin-bottom: 2px; cursor: pointer; }
+body:not(.home-page) .genre-list .song-item strong { display: block; font-size: 1.05rem; margin-bottom: 4px; }
+body:not(.home-page) .genre-list .song-item span { font-size: 0.9rem; }
