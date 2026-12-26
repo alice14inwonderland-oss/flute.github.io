@@ -82,6 +82,7 @@ function renderWorks() {
     (formFilter.value === "all" || (formFilter.value === "duo-piano" ? ((w.genres || []).includes("duo") && (w.genres || []).includes("piano")) : formFilter.value === "duo" ? ((w.genres || []).includes("duo") && !(w.genres || []).includes("piano")) : formFilter.value === "orchestra" ? ((w.genres || []).includes("orchestra") || (w.genres || []).includes("concerto")) : formFilter.value === "solo" ? ((w.genres || []).includes("solo-etude") || (w.genres || []).includes("method")) : formFilter.value === "piano" ? ((w.genres || []).includes("piano") || ((w.genres || []).includes("sonata") && !(w.genres || []).includes("duo"))) : (w.genres || []).includes(formFilter.value))) &&
     (!keyword || w.title.toLowerCase().includes(keyword) || w.composer.toLowerCase().includes(keyword) || (w.kana || "").includes(keyword) || (w.aliases || []).some(a => a.toLowerCase().includes(keyword)))
   );
+  filtered.sort((a, b) => (a.kana||"").localeCompare(b.kana||"", "ja"));
   resultTitle.textContent = "作品一覧（" + filtered.length + "曲）";
   workList.innerHTML = filtered.length ? filtered.map(work => `
     <div class="song-item" onclick="location.href='${work.link}'">
