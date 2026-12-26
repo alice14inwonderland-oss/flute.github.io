@@ -253,7 +253,7 @@ var d=new Date();var seed=d.getFullYear()*372+(d.getMonth()+1)*31+d.getDate();va
 function show(){var w=works[i];document.getElementById('today-title').textContent=w.title;
 document.getElementById('today-meta').textContent=(w.composer||'')+(w.eraLabel?' ／ '+w.eraLabel:'');
 document.getElementById('today-step').textContent=w.step||'今日の小さな一歩（5分）を、曲ページで見てみましょう。';
-document.getElementById('today-link').href=w.link+'#motivation';}
+document.getElementById('today-link').href=w.link;}
 document.getElementById('today-next').addEventListener('click',function(){i=(i+1+Math.floor(Math.random()*(works.length-1)))%works.length;show();});
 show();})();
 </script>
